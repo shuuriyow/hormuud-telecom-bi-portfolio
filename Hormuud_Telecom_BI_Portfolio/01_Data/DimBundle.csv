@@ -1,0 +1,9 @@
+bundle_id,bundle_name,bundle_category,data_volume_mb,voice_minutes,sms_count,validity_days,price_usd,plan_type
+1,Daily Maalinle 500MB,Data Only,500,0,0,1,0.5,Prepaid
+2,Daily Unlimited Night,Data Only,3072,0,0,1,1.0,Prepaid
+3,Weekly Xirmo 3GB,Data Only,3072,0,0,7,2.5,Prepaid
+4,Weekly Combo Plus,Combo,2048,60,50,7,3.5,Prepaid
+5,Monthly Anfac 12GB,Data Only,12288,0,0,30,8.0,Prepaid
+6,Monthly Anfac Super 30GB,Combo,30720,200,150,30,15.0,Prepaid
+7,Monthly Fiber/4G Home 100GB,Data Only,102400,0,0,30,30.0,Postpaid
+8,Enterprise Business Unlimited,Enterprise Combo,256000,1000,500,30,65.0,Enterprise

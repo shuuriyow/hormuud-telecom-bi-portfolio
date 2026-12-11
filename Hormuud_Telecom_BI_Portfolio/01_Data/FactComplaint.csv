@@ -1,0 +1,1401 @@
+complaint_id,date_key,customer_id,complaint_type,severity,support_channel,complaint_status,resolution_hours,satisfaction_score
+5001,20260130,1410,Slow Data Speed,Medium,Call Center 141,Resolved,23.3,4
+5002,20261020,4210,EVC Billing Dispute,Medium,WhatsApp Support,Closed,34.4,4
+5003,20240517,4989,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,18.1,5
+5004,20241001,2558,EVC Billing Dispute,Medium,Call Center 141,Resolved,26.0,5
+5005,20260606,3242,Slow Data Speed,High,Call Center 141,Closed,7.0,5
+5006,20240421,694,Slow Data Speed,Medium,Call Center 141,Closed,29.1,4
+5007,20250623,2454,Slow Data Speed,Low,Call Center 141,Resolved,36.1,4
+5008,20241028,4560,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,31.0,5
+5009,20261108,4123,Slow Data Speed,Low,Call Center 141,Resolved,41.4,4
+5010,20250430,2376,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,17.8,4
+5011,20260224,505,EVC Billing Dispute,Low,Service Center Walk-in,In Progress,,
+5012,20260914,2068,EVC Billing Dispute,High,Call Center 141,Resolved,11.6,4
+5013,20240425,3912,Network Drop / No Signal,Medium,MyHormuud App,Resolved,30.9,3
+5014,20240212,2760,Network Drop / No Signal,High,Service Center Walk-in,Resolved,7.2,5
+5015,20241228,11,Slow Data Speed,Low,MyHormuud App,In Progress,,
+5016,20260807,815,Slow Data Speed,Medium,Call Center 141,Resolved,31.5,3
+5017,20260908,2532,Bundle Activation Delay,High,Call Center 141,Resolved,4.4,5
+5018,20261118,2406,Slow Data Speed,Medium,Service Center Walk-in,Resolved,30.6,4
+5019,20250301,2883,Bundle Activation Delay,High,Service Center Walk-in,Resolved,5.2,5
+5020,20260321,4400,Slow Data Speed,Low,WhatsApp Support,Closed,24.8,4
+5021,20250321,850,SIM Swap / Registration,Medium,MyHormuud App,Open,,
+5022,20260521,3009,Network Drop / No Signal,Critical,Call Center 141,Resolved,3.2,5
+5023,20240701,4650,Network Drop / No Signal,Low,Call Center 141,Open,,
+5024,20241113,2028,Slow Data Speed,High,Call Center 141,Resolved,10.3,4
+5025,20261123,4025,SIM Swap / Registration,High,WhatsApp Support,Closed,12.9,4
+5026,20241202,2057,EVC Billing Dispute,Medium,Call Center 141,Resolved,22.7,5
+5027,20250325,3134,Network Drop / No Signal,Medium,Call Center 141,Resolved,8.9,4
+5028,20241013,1114,Network Drop / No Signal,Low,Call Center 141,Resolved,18.9,4
+5029,20251101,1446,Network Drop / No Signal,High,Call Center 141,Open,,
+5030,20250810,1893,SIM Swap / Registration,Medium,Call Center 141,Closed,28.8,4
+5031,20240430,3198,EVC Billing Dispute,Medium,Call Center 141,Resolved,31.6,4
+5032,20260601,3300,Slow Data Speed,Low,Service Center Walk-in,Resolved,45.6,4
+5033,20250322,243,SIM Swap / Registration,Low,Call Center 141,Resolved,41.2,4
+5034,20240106,4148,Slow Data Speed,High,Service Center Walk-in,Resolved,14.7,5
+5035,20250803,2472,SIM Swap / Registration,Low,Call Center 141,Open,,
+5036,20260428,2645,SIM Swap / Registration,Low,Call Center 141,Resolved,4.8,5
+5037,20261028,4963,Slow Data Speed,Medium,WhatsApp Support,Resolved,14.6,5
+5038,20250324,375,Bundle Activation Delay,Critical,Call Center 141,Resolved,2.2,5
+5039,20260908,923,Slow Data Speed,Medium,Call Center 141,Resolved,23.3,4
+5040,20250920,946,Slow Data Speed,Medium,WhatsApp Support,Open,,
+5041,20260728,4322,Bundle Activation Delay,Medium,Call Center 141,Resolved,2.6,5
+5042,20251212,616,Bundle Activation Delay,Medium,Call Center 141,Resolved,21.3,4
+5043,20250203,3699,Slow Data Speed,High,MyHormuud App,Resolved,6.0,4
+5044,20250625,824,Bundle Activation Delay,High,WhatsApp Support,Open,,
+5045,20261021,4230,Slow Data Speed,Medium,MyHormuud App,Resolved,8.2,4
+5046,20240920,2933,Bundle Activation Delay,High,Call Center 141,Closed,4.9,5
+5047,20251020,1075,Bundle Activation Delay,High,Call Center 141,Resolved,8.5,5
+5048,20261018,4359,Network Drop / No Signal,Low,Call Center 141,Open,,
+5049,20260421,3030,Slow Data Speed,Medium,Call Center 141,Resolved,17.2,4
+5050,20260616,1146,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.6,5
+5051,20250530,2322,SIM Swap / Registration,Low,Call Center 141,Closed,7.2,5
+5052,20250618,3378,Bundle Activation Delay,Low,MyHormuud App,In Progress,,
+5053,20240726,4594,Slow Data Speed,Low,WhatsApp Support,Closed,27.9,4
+5054,20240626,137,Slow Data Speed,Low,Call Center 141,Closed,51.3,3
+5055,20260720,3561,Bundle Activation Delay,Low,WhatsApp Support,Resolved,27.1,4
+5056,20251024,1200,Bundle Activation Delay,Medium,Call Center 141,Resolved,14.0,4
+5057,20250223,3753,Slow Data Speed,Low,Service Center Walk-in,Resolved,17.1,5
+5058,20260125,2569,Bundle Activation Delay,High,WhatsApp Support,Resolved,10.5,5
+5059,20260313,3985,Network Drop / No Signal,Low,WhatsApp Support,Resolved,56.9,3
+5060,20250528,3720,Bundle Activation Delay,Medium,Call Center 141,Resolved,21.2,4
+5061,20261122,450,Slow Data Speed,Medium,WhatsApp Support,Open,,
+5062,20250124,1365,Slow Data Speed,Low,MyHormuud App,Resolved,39.6,3
+5063,20250131,1114,EVC Billing Dispute,Low,Call Center 141,Closed,36.1,4
+5064,20260402,3874,Slow Data Speed,Low,Call Center 141,Resolved,24.5,5
+5065,20240831,4531,Slow Data Speed,Medium,WhatsApp Support,Resolved,19.8,4
+5066,20250909,3883,Slow Data Speed,Medium,Call Center 141,Resolved,26.9,4
+5067,20251019,276,EVC Billing Dispute,Critical,WhatsApp Support,Closed,3.6,4
+5068,20250727,4594,SIM Swap / Registration,Medium,WhatsApp Support,In Progress,,
+5069,20250802,4780,Network Drop / No Signal,Medium,Call Center 141,Resolved,24.0,5
+5070,20261105,2098,Bundle Activation Delay,Low,Call Center 141,Resolved,34.0,5
+5071,20240426,3833,EVC Billing Dispute,Critical,Service Center Walk-in,Resolved,5.1,5
+5072,20251027,2473,SIM Swap / Registration,Medium,Call Center 141,Open,,
+5073,20250323,858,Bundle Activation Delay,High,Call Center 141,Resolved,8.8,5
+5074,20260707,4445,SIM Swap / Registration,Medium,Service Center Walk-in,Closed,16.9,5
+5075,20240518,176,Bundle Activation Delay,High,Call Center 141,Resolved,12.8,5
+5076,20251206,302,Slow Data Speed,Critical,Call Center 141,Closed,6.9,5
+5077,20260501,4199,Bundle Activation Delay,Medium,Call Center 141,Resolved,23.9,5
+5078,20260329,4936,Network Drop / No Signal,High,Call Center 141,Resolved,9.2,4
+5079,20251107,2782,Network Drop / No Signal,Medium,MyHormuud App,Resolved,26.6,4
+5080,20260629,3807,Slow Data Speed,Medium,Call Center 141,Resolved,37.5,4
+5081,20250418,4927,Slow Data Speed,Medium,Service Center Walk-in,Resolved,17.0,5
+5082,20241030,1080,Network Drop / No Signal,Low,Call Center 141,Resolved,55.6,2
+5083,20260807,2181,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,9.5,5
+5084,20260725,3332,Network Drop / No Signal,Medium,Call Center 141,Closed,25.0,4
+5085,20260112,3308,Slow Data Speed,Low,Call Center 141,Resolved,42.9,3
+5086,20240723,2517,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5087,20250425,450,Slow Data Speed,Medium,MyHormuud App,Resolved,30.9,4
+5088,20250910,1224,EVC Billing Dispute,Medium,Call Center 141,Resolved,25.6,4
+5089,20260517,2234,Bundle Activation Delay,Low,WhatsApp Support,Resolved,34.8,4
+5090,20241027,303,Slow Data Speed,Medium,Service Center Walk-in,Resolved,20.1,2
+5091,20260114,4942,Bundle Activation Delay,Low,WhatsApp Support,Resolved,54.6,4
+5092,20241215,2625,EVC Billing Dispute,High,Service Center Walk-in,Resolved,9.1,5
+5093,20260626,1348,Bundle Activation Delay,Medium,WhatsApp Support,Open,,
+5094,20260303,3793,Network Drop / No Signal,Medium,MyHormuud App,Resolved,21.2,4
+5095,20260409,1848,SIM Swap / Registration,Low,Service Center Walk-in,Resolved,42.2,4
+5096,20251128,2646,Slow Data Speed,Medium,WhatsApp Support,In Progress,,
+5097,20251002,3527,Slow Data Speed,Low,Call Center 141,Resolved,46.2,4
+5098,20260910,4072,Slow Data Speed,Medium,MyHormuud App,Resolved,17.3,5
+5099,20240714,4177,Network Drop / No Signal,Medium,WhatsApp Support,In Progress,,
+5100,20260213,1858,Bundle Activation Delay,High,Service Center Walk-in,Resolved,4.9,5
+5101,20261027,3392,Network Drop / No Signal,Critical,Service Center Walk-in,In Progress,,
+5102,20240429,4022,Bundle Activation Delay,Critical,Service Center Walk-in,Closed,6.2,5
+5103,20240706,3602,Slow Data Speed,Medium,MyHormuud App,Resolved,31.1,4
+5104,20260613,2500,Slow Data Speed,Medium,Call Center 141,Resolved,15.3,5
+5105,20240504,4746,Bundle Activation Delay,Medium,Call Center 141,Resolved,27.5,4
+5106,20260306,4351,Slow Data Speed,Critical,Call Center 141,Resolved,1.2,4
+5107,20250427,3018,Slow Data Speed,High,WhatsApp Support,Resolved,8.8,4
+5108,20260301,4102,Slow Data Speed,High,Call Center 141,Resolved,4.7,5
+5109,20250704,4312,EVC Billing Dispute,High,Call Center 141,Resolved,10.7,4
+5110,20260727,1240,Slow Data Speed,Medium,Service Center Walk-in,Resolved,32.6,3
+5111,20251230,2163,EVC Billing Dispute,Low,WhatsApp Support,Resolved,42.7,3
+5112,20250720,470,Slow Data Speed,Medium,Service Center Walk-in,Open,,
+5113,20260330,139,Network Drop / No Signal,High,Call Center 141,Resolved,4.5,5
+5114,20260223,4353,Network Drop / No Signal,Low,WhatsApp Support,Resolved,33.2,4
+5115,20250424,1763,Network Drop / No Signal,Low,MyHormuud App,Resolved,46.2,3
+5116,20240117,2146,Slow Data Speed,Low,MyHormuud App,Resolved,21.3,4
+5117,20251015,3242,Network Drop / No Signal,Medium,Call Center 141,Resolved,16.7,5
+5118,20251203,3157,Slow Data Speed,Medium,Call Center 141,Closed,19.3,3
+5119,20261012,1006,SIM Swap / Registration,Medium,Call Center 141,Open,,
+5120,20240707,3522,Bundle Activation Delay,Medium,MyHormuud App,Resolved,21.5,4
+5121,20241208,4946,Bundle Activation Delay,Critical,MyHormuud App,Resolved,3.5,5
+5122,20260819,1404,Slow Data Speed,Medium,Call Center 141,Resolved,13.5,5
+5123,20261015,777,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,23.8,3
+5124,20251225,2629,Slow Data Speed,Low,WhatsApp Support,Resolved,19.4,4
+5125,20260615,2887,Slow Data Speed,Critical,Call Center 141,Resolved,3.4,4
+5126,20240128,2687,Slow Data Speed,Low,Call Center 141,Open,,
+5127,20260222,1019,Slow Data Speed,High,WhatsApp Support,Closed,12.7,5
+5128,20240212,4003,Slow Data Speed,High,Service Center Walk-in,Resolved,10.2,4
+5129,20260419,3369,Slow Data Speed,High,Call Center 141,Resolved,5.0,5
+5130,20250408,2156,Network Drop / No Signal,High,WhatsApp Support,Resolved,7.9,5
+5131,20241025,3071,Slow Data Speed,Medium,Call Center 141,Closed,43.5,3
+5132,20240206,2404,Slow Data Speed,High,Call Center 141,In Progress,,
+5133,20260802,1147,Slow Data Speed,Low,MyHormuud App,Resolved,19.9,4
+5134,20240702,3745,Slow Data Speed,Medium,Service Center Walk-in,Resolved,18.8,4
+5135,20251208,3795,Slow Data Speed,High,Service Center Walk-in,Resolved,13.4,5
+5136,20241122,4514,Network Drop / No Signal,Low,MyHormuud App,Resolved,47.0,3
+5137,20240611,1288,Network Drop / No Signal,High,Service Center Walk-in,Resolved,5.6,5
+5138,20251110,3252,Slow Data Speed,Critical,Call Center 141,Resolved,4.6,5
+5139,20260706,4753,Network Drop / No Signal,Medium,Call Center 141,Resolved,4.3,4
+5140,20261015,3389,Slow Data Speed,Low,Service Center Walk-in,Open,,
+5141,20251127,2897,Slow Data Speed,Medium,Call Center 141,In Progress,,
+5142,20260302,1761,Bundle Activation Delay,Low,Call Center 141,Resolved,32.3,4
+5143,20250625,4924,Slow Data Speed,Low,WhatsApp Support,Resolved,46.9,2
+5144,20250522,1950,Slow Data Speed,Low,WhatsApp Support,Resolved,48.9,4
+5145,20240316,3343,Bundle Activation Delay,Medium,Call Center 141,Resolved,25.0,4
+5146,20241017,1883,Slow Data Speed,Low,Call Center 141,Resolved,18.9,4
+5147,20250427,2626,Network Drop / No Signal,Medium,Call Center 141,Resolved,32.3,5
+5148,20251012,3397,SIM Swap / Registration,High,MyHormuud App,Resolved,17.7,5
+5149,20251002,148,Network Drop / No Signal,Medium,Service Center Walk-in,Closed,23.4,4
+5150,20250807,3876,Network Drop / No Signal,High,Call Center 141,Resolved,7.0,5
+5151,20250128,3203,Network Drop / No Signal,Medium,Call Center 141,Open,,
+5152,20250104,3520,Network Drop / No Signal,Medium,MyHormuud App,Resolved,19.3,4
+5153,20241201,2390,Bundle Activation Delay,Medium,Call Center 141,Resolved,11.1,5
+5154,20251010,4459,Bundle Activation Delay,Critical,Call Center 141,Closed,6.0,4
+5155,20261027,2130,Bundle Activation Delay,Low,WhatsApp Support,Resolved,40.9,3
+5156,20260618,390,Slow Data Speed,Low,Call Center 141,Resolved,34.8,3
+5157,20250606,3065,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,20.4,4
+5158,20260626,4035,Slow Data Speed,Medium,Service Center Walk-in,Resolved,29.4,3
+5159,20240814,4394,Network Drop / No Signal,Low,MyHormuud App,Resolved,30.4,5
+5160,20250618,3550,Slow Data Speed,Medium,WhatsApp Support,Closed,19.0,4
+5161,20240722,760,SIM Swap / Registration,Low,Service Center Walk-in,Resolved,29.9,4
+5162,20250219,4598,Bundle Activation Delay,High,WhatsApp Support,Resolved,11.9,5
+5163,20250919,3623,Network Drop / No Signal,High,Service Center Walk-in,Resolved,6.7,5
+5164,20250624,3619,EVC Billing Dispute,High,Call Center 141,Resolved,11.6,5
+5165,20260925,635,Slow Data Speed,Medium,Call Center 141,Resolved,24.3,5
+5166,20260422,1588,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,19.1,4
+5167,20251118,3910,Slow Data Speed,Medium,WhatsApp Support,Resolved,20.2,4
+5168,20250315,4397,Bundle Activation Delay,Medium,Call Center 141,Resolved,3.5,4
+5169,20261103,1644,Network Drop / No Signal,Low,Call Center 141,Resolved,52.4,2
+5170,20250806,2845,EVC Billing Dispute,Low,Service Center Walk-in,In Progress,,
+5171,20240811,329,Slow Data Speed,Medium,Service Center Walk-in,Open,,
+5172,20250919,1624,Slow Data Speed,High,WhatsApp Support,Closed,10.5,5
+5173,20260930,948,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,23.9,4
+5174,20250405,2554,Network Drop / No Signal,Medium,Call Center 141,Resolved,42.3,4
+5175,20260226,1698,Network Drop / No Signal,Medium,Call Center 141,Resolved,20.0,5
+5176,20240405,207,Slow Data Speed,High,Call Center 141,Resolved,4.6,5
+5177,20260215,2243,Network Drop / No Signal,Medium,Call Center 141,Resolved,32.1,3
+5178,20250911,2116,Slow Data Speed,Medium,MyHormuud App,Resolved,28.2,4
+5179,20251129,163,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,37.7,3
+5180,20250914,2852,Slow Data Speed,High,WhatsApp Support,Open,,
+5181,20240310,1873,EVC Billing Dispute,Low,WhatsApp Support,Resolved,59.1,2
+5182,20250131,1394,Bundle Activation Delay,High,Service Center Walk-in,Resolved,10.4,5
+5183,20250317,708,Slow Data Speed,Low,MyHormuud App,In Progress,,
+5184,20260617,1801,Slow Data Speed,Medium,WhatsApp Support,Resolved,22.7,5
+5185,20261007,3986,Bundle Activation Delay,High,Call Center 141,Resolved,7.1,5
+5186,20260522,462,SIM Swap / Registration,Medium,Call Center 141,Resolved,31.2,4
+5187,20250322,3037,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,20.8,3
+5188,20240220,2232,Slow Data Speed,Medium,Call Center 141,Resolved,21.7,4
+5189,20250221,4032,Slow Data Speed,Medium,WhatsApp Support,Resolved,31.4,4
+5190,20250821,3706,Network Drop / No Signal,High,Call Center 141,Resolved,14.1,4
+5191,20240210,4427,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,16.9,5
+5192,20240118,4947,Network Drop / No Signal,Low,Call Center 141,Resolved,41.5,3
+5193,20250410,4703,EVC Billing Dispute,Medium,Call Center 141,Resolved,18.8,4
+5194,20240220,4254,Slow Data Speed,Critical,Service Center Walk-in,Resolved,6.5,5
+5195,20250523,2339,Network Drop / No Signal,High,Call Center 141,Resolved,16.2,5
+5196,20240121,1579,SIM Swap / Registration,High,MyHormuud App,Resolved,13.7,5
+5197,20240505,940,Network Drop / No Signal,Medium,MyHormuud App,Resolved,15.3,4
+5198,20250817,3867,Network Drop / No Signal,Critical,Call Center 141,Resolved,2.8,5
+5199,20261030,4009,Slow Data Speed,Low,Service Center Walk-in,Open,,
+5200,20250518,3914,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,20.4,3
+5201,20261121,2674,Slow Data Speed,High,MyHormuud App,Resolved,8.6,5
+5202,20251202,2636,Network Drop / No Signal,High,Call Center 141,Closed,12.5,5
+5203,20260521,409,Bundle Activation Delay,High,Call Center 141,Resolved,5.4,5
+5204,20241001,3461,Slow Data Speed,Medium,Call Center 141,Resolved,23.1,4
+5205,20251114,1960,Bundle Activation Delay,Medium,Service Center Walk-in,Closed,23.7,4
+5206,20250531,2423,Slow Data Speed,Medium,Call Center 141,In Progress,,
+5207,20250904,3933,Network Drop / No Signal,Low,Call Center 141,Resolved,34.0,4
+5208,20260915,4199,Network Drop / No Signal,Medium,Call Center 141,Resolved,28.3,4
+5209,20250906,3246,Bundle Activation Delay,Low,WhatsApp Support,Resolved,26.4,4
+5210,20261106,3004,Slow Data Speed,Low,MyHormuud App,Resolved,31.5,4
+5211,20260726,3027,Network Drop / No Signal,Critical,WhatsApp Support,Resolved,5.1,4
+5212,20260422,4843,Network Drop / No Signal,Critical,WhatsApp Support,Resolved,6.9,5
+5213,20250218,2654,Slow Data Speed,Medium,WhatsApp Support,Closed,27.6,4
+5214,20250908,306,Slow Data Speed,Medium,Call Center 141,Resolved,20.3,5
+5215,20240403,2987,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,3.4,5
+5216,20260310,3379,Bundle Activation Delay,High,Call Center 141,Resolved,15.1,5
+5217,20260902,781,Bundle Activation Delay,High,WhatsApp Support,In Progress,,
+5218,20240617,2024,EVC Billing Dispute,Low,WhatsApp Support,Resolved,42.1,4
+5219,20261031,2853,SIM Swap / Registration,High,Call Center 141,Open,,
+5220,20260817,4825,Slow Data Speed,Medium,Call Center 141,Closed,30.4,3
+5221,20251230,1036,Slow Data Speed,Low,WhatsApp Support,Resolved,39.8,4
+5222,20251224,3371,Slow Data Speed,Medium,Call Center 141,Resolved,16.1,4
+5223,20250924,3296,Slow Data Speed,Medium,WhatsApp Support,Resolved,26.7,4
+5224,20260605,187,EVC Billing Dispute,Medium,WhatsApp Support,Open,,
+5225,20250819,2757,SIM Swap / Registration,Critical,WhatsApp Support,Resolved,6.0,5
+5226,20260202,4696,Slow Data Speed,Medium,Call Center 141,Resolved,29.5,4
+5227,20240221,4285,Slow Data Speed,Medium,Service Center Walk-in,Resolved,3.0,5
+5228,20240223,1047,Slow Data Speed,Medium,Call Center 141,Resolved,7.8,5
+5229,20260809,2323,Network Drop / No Signal,Medium,Call Center 141,Resolved,17.4,5
+5230,20260220,931,Slow Data Speed,Medium,Call Center 141,Closed,14.5,5
+5231,20260919,3538,Bundle Activation Delay,High,WhatsApp Support,Resolved,11.2,5
+5232,20250717,2541,Bundle Activation Delay,High,Service Center Walk-in,Resolved,2.8,4
+5233,20251218,1543,Slow Data Speed,Medium,MyHormuud App,Resolved,31.8,4
+5234,20260905,110,EVC Billing Dispute,Low,WhatsApp Support,Closed,59.6,2
+5235,20240531,400,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,22.9,4
+5236,20260418,1317,Network Drop / No Signal,Medium,Call Center 141,Closed,31.0,3
+5237,20261007,2199,EVC Billing Dispute,High,WhatsApp Support,Resolved,13.7,5
+5238,20240122,2442,Slow Data Speed,High,Call Center 141,Resolved,13.8,5
+5239,20260106,4500,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,16.2,5
+5240,20261104,1807,Slow Data Speed,Medium,Service Center Walk-in,Resolved,24.6,4
+5241,20250923,1715,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,9.0,3
+5242,20240725,230,Slow Data Speed,Medium,MyHormuud App,Resolved,13.8,4
+5243,20240529,32,Slow Data Speed,Medium,MyHormuud App,Open,,
+5244,20240727,1551,Slow Data Speed,Medium,MyHormuud App,Closed,36.8,4
+5245,20261026,3370,EVC Billing Dispute,Low,Service Center Walk-in,Closed,30.3,4
+5246,20250405,2290,EVC Billing Dispute,High,Service Center Walk-in,Resolved,13.1,4
+5247,20250314,1938,SIM Swap / Registration,Low,Service Center Walk-in,Open,,
+5248,20261009,4432,Slow Data Speed,Critical,Call Center 141,Resolved,5.0,5
+5249,20240422,2710,EVC Billing Dispute,Low,MyHormuud App,Resolved,35.7,3
+5250,20260901,2952,Network Drop / No Signal,High,Call Center 141,Resolved,8.5,5
+5251,20250928,455,EVC Billing Dispute,Medium,Call Center 141,Closed,26.4,5
+5252,20240916,1401,Bundle Activation Delay,Critical,Call Center 141,Resolved,5.4,5
+5253,20251110,2937,Bundle Activation Delay,Medium,Call Center 141,Resolved,18.8,5
+5254,20260110,4489,Network Drop / No Signal,Low,WhatsApp Support,Resolved,51.8,3
+5255,20241103,363,Slow Data Speed,Medium,Service Center Walk-in,Resolved,26.5,4
+5256,20260101,1134,EVC Billing Dispute,Low,Call Center 141,Resolved,5.2,5
+5257,20260415,3379,Slow Data Speed,Medium,Call Center 141,Open,,
+5258,20250512,2940,Network Drop / No Signal,High,Service Center Walk-in,Resolved,7.6,4
+5259,20250803,4133,SIM Swap / Registration,Low,Call Center 141,Resolved,43.5,4
+5260,20251207,936,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,25.7,4
+5261,20240603,4953,Slow Data Speed,Low,Call Center 141,Resolved,54.0,2
+5262,20250505,3176,SIM Swap / Registration,Critical,Call Center 141,Resolved,6.1,5
+5263,20261120,3902,SIM Swap / Registration,Medium,Call Center 141,Resolved,30.5,4
+5264,20240208,2009,Bundle Activation Delay,High,WhatsApp Support,Resolved,14.5,5
+5265,20261121,1993,Bundle Activation Delay,Low,Call Center 141,Open,,
+5266,20240122,4637,Network Drop / No Signal,Medium,MyHormuud App,Resolved,10.7,5
+5267,20240203,4684,EVC Billing Dispute,Medium,Call Center 141,Resolved,29.5,4
+5268,20260418,4533,Slow Data Speed,Low,Service Center Walk-in,Closed,24.0,5
+5269,20260812,3186,Slow Data Speed,Low,Service Center Walk-in,Resolved,42.3,4
+5270,20250621,4099,Bundle Activation Delay,Critical,Call Center 141,Closed,3.9,5
+5271,20241227,2929,Slow Data Speed,Medium,Service Center Walk-in,In Progress,,
+5272,20250817,4657,Slow Data Speed,Medium,Call Center 141,Resolved,27.9,3
+5273,20251021,683,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,22.6,5
+5274,20250906,424,Slow Data Speed,Medium,Call Center 141,Resolved,10.1,4
+5275,20260606,4540,Bundle Activation Delay,Critical,Call Center 141,Resolved,4.5,5
+5276,20250414,3516,Slow Data Speed,Medium,Service Center Walk-in,Open,,
+5277,20260710,2434,Slow Data Speed,Low,WhatsApp Support,Open,,
+5278,20251024,559,Network Drop / No Signal,Medium,Service Center Walk-in,In Progress,,
+5279,20250415,1762,Bundle Activation Delay,High,Call Center 141,Resolved,7.9,5
+5280,20260429,583,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,30.0,4
+5281,20260524,4408,Network Drop / No Signal,High,MyHormuud App,Resolved,5.1,5
+5282,20241119,4343,Slow Data Speed,Low,Service Center Walk-in,Resolved,14.8,4
+5283,20250404,1583,EVC Billing Dispute,Medium,WhatsApp Support,In Progress,,
+5284,20260727,1981,Bundle Activation Delay,Low,Call Center 141,Closed,26.1,4
+5285,20240512,841,Slow Data Speed,Medium,WhatsApp Support,Resolved,16.7,5
+5286,20251005,2249,Slow Data Speed,Medium,Call Center 141,Open,,
+5287,20260713,1303,Slow Data Speed,Low,MyHormuud App,Resolved,38.1,4
+5288,20251016,3060,Slow Data Speed,Medium,WhatsApp Support,Resolved,23.9,5
+5289,20241104,396,Slow Data Speed,High,WhatsApp Support,Resolved,6.6,4
+5290,20260930,4602,SIM Swap / Registration,Low,MyHormuud App,Resolved,56.7,3
+5291,20250502,2311,Network Drop / No Signal,Low,WhatsApp Support,Open,,
+5292,20250913,1040,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,21.9,4
+5293,20260104,855,EVC Billing Dispute,Medium,Call Center 141,Closed,29.9,4
+5294,20261031,4659,Slow Data Speed,High,Call Center 141,Resolved,14.5,5
+5295,20250810,4269,EVC Billing Dispute,High,Call Center 141,Resolved,9.2,5
+5296,20240723,4263,Slow Data Speed,Low,Call Center 141,Resolved,33.2,3
+5297,20260425,282,Slow Data Speed,Medium,Call Center 141,Open,,
+5298,20260928,3527,Slow Data Speed,Medium,Call Center 141,Resolved,32.0,4
+5299,20260605,2747,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5300,20251010,4901,Slow Data Speed,Low,Call Center 141,Resolved,59.3,2
+5301,20260425,1585,Network Drop / No Signal,Medium,Call Center 141,Resolved,26.9,4
+5302,20260909,2056,EVC Billing Dispute,Low,Call Center 141,Closed,37.7,4
+5303,20261014,387,Network Drop / No Signal,Medium,Call Center 141,Resolved,27.6,3
+5304,20260204,4989,Network Drop / No Signal,High,MyHormuud App,Resolved,11.7,4
+5305,20261016,1751,Slow Data Speed,Medium,WhatsApp Support,Resolved,14.0,4
+5306,20260529,2415,Slow Data Speed,Medium,MyHormuud App,Resolved,18.7,4
+5307,20260725,1112,Slow Data Speed,Critical,MyHormuud App,Resolved,3.6,5
+5308,20260718,634,Network Drop / No Signal,Critical,Call Center 141,Resolved,5.2,5
+5309,20240515,1748,Bundle Activation Delay,Medium,Call Center 141,Closed,28.7,4
+5310,20240127,1179,Slow Data Speed,Medium,Call Center 141,Resolved,30.5,4
+5311,20260220,1655,EVC Billing Dispute,Low,MyHormuud App,Resolved,12.9,5
+5312,20240316,72,Slow Data Speed,Medium,Service Center Walk-in,Resolved,31.0,4
+5313,20240708,3846,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,14.6,5
+5314,20241013,2297,Slow Data Speed,Medium,Call Center 141,Resolved,31.7,4
+5315,20260729,3129,Slow Data Speed,High,Service Center Walk-in,Resolved,5.8,5
+5316,20260306,2353,EVC Billing Dispute,High,MyHormuud App,Resolved,11.5,5
+5317,20261124,1888,Network Drop / No Signal,Medium,Call Center 141,Closed,17.9,4
+5318,20261104,269,Slow Data Speed,Medium,Call Center 141,Resolved,24.6,3
+5319,20260413,3586,Network Drop / No Signal,Medium,WhatsApp Support,Closed,21.3,4
+5320,20261119,698,Slow Data Speed,Medium,WhatsApp Support,Open,,
+5321,20250506,1255,Bundle Activation Delay,High,WhatsApp Support,Resolved,9.0,5
+5322,20240219,2862,Slow Data Speed,Low,WhatsApp Support,Resolved,23.8,3
+5323,20260913,2796,Bundle Activation Delay,Medium,Call Center 141,Resolved,20.3,4
+5324,20251226,1491,Network Drop / No Signal,High,MyHormuud App,Open,,
+5325,20250313,557,Slow Data Speed,Medium,Service Center Walk-in,Resolved,35.8,4
+5326,20261106,1705,Slow Data Speed,Low,MyHormuud App,Open,,
+5327,20260718,2101,EVC Billing Dispute,Low,WhatsApp Support,Resolved,53.5,3
+5328,20260224,2048,Network Drop / No Signal,High,MyHormuud App,Resolved,6.7,5
+5329,20240820,563,Network Drop / No Signal,Low,MyHormuud App,Resolved,31.4,4
+5330,20240305,3990,Slow Data Speed,High,WhatsApp Support,Resolved,12.8,5
+5331,20250507,3477,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,26.8,4
+5332,20260114,3963,Bundle Activation Delay,Low,Call Center 141,Resolved,40.8,3
+5333,20250825,2462,EVC Billing Dispute,High,Call Center 141,Resolved,8.5,5
+5334,20260905,1790,Network Drop / No Signal,Low,WhatsApp Support,Resolved,34.1,5
+5335,20240705,1473,EVC Billing Dispute,Medium,WhatsApp Support,Closed,13.1,4
+5336,20260713,3589,Network Drop / No Signal,Critical,Call Center 141,Resolved,5.2,5
+5337,20250523,2899,Bundle Activation Delay,Low,MyHormuud App,In Progress,,
+5338,20250823,1760,Slow Data Speed,Medium,Call Center 141,Resolved,12.9,5
+5339,20250327,1188,Slow Data Speed,Medium,MyHormuud App,Open,,
+5340,20251026,1822,Slow Data Speed,Medium,MyHormuud App,Resolved,17.0,4
+5341,20260513,2548,Slow Data Speed,Low,Call Center 141,In Progress,,
+5342,20240309,4387,Slow Data Speed,Low,Call Center 141,Resolved,40.0,4
+5343,20250110,4884,Slow Data Speed,Critical,MyHormuud App,Resolved,6.6,4
+5344,20260513,4159,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,7.0,5
+5345,20241126,1470,Slow Data Speed,Medium,Service Center Walk-in,Resolved,27.2,4
+5346,20251117,3745,Slow Data Speed,Low,WhatsApp Support,Resolved,33.6,3
+5347,20240821,1585,Network Drop / No Signal,Low,Call Center 141,Resolved,42.2,3
+5348,20260412,1684,Bundle Activation Delay,High,WhatsApp Support,Resolved,9.9,5
+5349,20260303,278,Network Drop / No Signal,High,Call Center 141,Resolved,10.6,5
+5350,20240413,1126,Slow Data Speed,Critical,Call Center 141,Resolved,3.2,5
+5351,20260625,108,Network Drop / No Signal,Medium,Call Center 141,Resolved,17.3,5
+5352,20241129,4461,Bundle Activation Delay,High,Call Center 141,Open,,
+5353,20260102,3446,Slow Data Speed,Low,Call Center 141,Resolved,38.8,3
+5354,20260724,1760,Slow Data Speed,High,Call Center 141,Resolved,10.7,5
+5355,20260616,1003,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,2.8,5
+5356,20260628,523,Network Drop / No Signal,Low,WhatsApp Support,Resolved,19.4,4
+5357,20261121,1694,SIM Swap / Registration,Low,Call Center 141,Resolved,31.8,4
+5358,20241227,1620,EVC Billing Dispute,Critical,MyHormuud App,Closed,6.4,5
+5359,20250916,3213,Slow Data Speed,Low,Call Center 141,Open,,
+5360,20261017,4394,Slow Data Speed,Medium,Call Center 141,Resolved,34.0,4
+5361,20260103,826,Slow Data Speed,Medium,Call Center 141,Resolved,20.9,4
+5362,20240703,1637,Bundle Activation Delay,Medium,MyHormuud App,Resolved,10.3,5
+5363,20260326,3452,Slow Data Speed,Medium,MyHormuud App,Resolved,31.7,3
+5364,20250304,720,Bundle Activation Delay,High,Call Center 141,Resolved,9.6,4
+5365,20260727,449,Bundle Activation Delay,High,Call Center 141,Open,,
+5366,20260418,2032,Network Drop / No Signal,Medium,Call Center 141,Resolved,36.2,4
+5367,20251009,3717,Bundle Activation Delay,Medium,Call Center 141,Resolved,16.7,4
+5368,20241128,4278,SIM Swap / Registration,Low,Call Center 141,Resolved,28.9,3
+5369,20250208,2734,Network Drop / No Signal,Low,Call Center 141,Open,,
+5370,20261018,477,Network Drop / No Signal,Low,Call Center 141,Resolved,42.4,4
+5371,20240611,525,Slow Data Speed,Medium,Call Center 141,Resolved,34.3,3
+5372,20261107,2173,SIM Swap / Registration,Medium,Call Center 141,Resolved,31.3,4
+5373,20250331,2585,EVC Billing Dispute,High,MyHormuud App,Resolved,17.4,4
+5374,20261011,2871,Slow Data Speed,Medium,Call Center 141,Closed,22.7,5
+5375,20260722,904,Network Drop / No Signal,Medium,MyHormuud App,Resolved,12.7,3
+5376,20250115,3834,Network Drop / No Signal,Low,MyHormuud App,In Progress,,
+5377,20261017,3228,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,24.2,4
+5378,20240212,2259,Slow Data Speed,Medium,Call Center 141,Resolved,18.0,4
+5379,20260818,1126,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,35.7,3
+5380,20260428,1881,Network Drop / No Signal,Medium,MyHormuud App,Resolved,8.5,3
+5381,20240912,1598,Slow Data Speed,Low,WhatsApp Support,Resolved,33.0,4
+5382,20260618,4025,Slow Data Speed,Low,Call Center 141,Resolved,30.5,5
+5383,20250618,856,SIM Swap / Registration,Medium,Call Center 141,Open,,
+5384,20260707,576,Slow Data Speed,High,Service Center Walk-in,Resolved,9.1,4
+5385,20240220,2998,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,27.3,4
+5386,20260301,4624,Bundle Activation Delay,Low,Call Center 141,Resolved,31.7,4
+5387,20260307,1262,Slow Data Speed,Medium,WhatsApp Support,Resolved,31.7,4
+5388,20241225,2230,Bundle Activation Delay,Low,WhatsApp Support,Resolved,36.8,4
+5389,20260620,1657,Slow Data Speed,Medium,Call Center 141,Resolved,20.0,3
+5390,20260610,272,EVC Billing Dispute,Low,Call Center 141,Resolved,36.8,4
+5391,20250621,2166,Bundle Activation Delay,Medium,Call Center 141,Resolved,20.5,4
+5392,20260107,4921,Slow Data Speed,Critical,Call Center 141,Resolved,2.9,5
+5393,20250625,1144,Slow Data Speed,Medium,Call Center 141,Resolved,8.4,4
+5394,20251126,1976,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.3,5
+5395,20260722,4673,Network Drop / No Signal,High,WhatsApp Support,Closed,10.8,5
+5396,20240120,1155,Slow Data Speed,High,Call Center 141,Resolved,6.2,3
+5397,20250208,3887,Slow Data Speed,Medium,Call Center 141,Resolved,13.8,5
+5398,20241012,4056,Network Drop / No Signal,High,Call Center 141,Resolved,5.9,5
+5399,20241017,2608,Bundle Activation Delay,Medium,Call Center 141,Resolved,13.6,5
+5400,20240424,986,Network Drop / No Signal,Medium,MyHormuud App,Closed,31.1,3
+5401,20240723,242,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,18.1,5
+5402,20260211,4795,Network Drop / No Signal,High,WhatsApp Support,Resolved,14.0,5
+5403,20240627,1197,Slow Data Speed,Medium,WhatsApp Support,Resolved,24.1,4
+5404,20250924,195,SIM Swap / Registration,Low,WhatsApp Support,Resolved,59.1,3
+5405,20251026,4321,Slow Data Speed,Medium,Call Center 141,Resolved,25.5,4
+5406,20250813,3207,EVC Billing Dispute,Medium,Call Center 141,Resolved,30.2,3
+5407,20240912,3753,EVC Billing Dispute,High,WhatsApp Support,Resolved,9.8,5
+5408,20260825,3755,Bundle Activation Delay,Critical,Call Center 141,Resolved,2.7,5
+5409,20251230,1452,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,21.4,3
+5410,20260909,2661,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,27.5,4
+5411,20250613,900,Slow Data Speed,High,Call Center 141,Resolved,14.0,3
+5412,20251007,2333,Network Drop / No Signal,High,Call Center 141,Resolved,11.2,4
+5413,20241205,972,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,25.0,3
+5414,20260813,2844,Slow Data Speed,Medium,Service Center Walk-in,Resolved,27.9,4
+5415,20260611,1814,Network Drop / No Signal,Low,MyHormuud App,Resolved,40.6,3
+5416,20260630,4336,EVC Billing Dispute,Critical,MyHormuud App,Closed,2.4,5
+5417,20250217,3996,SIM Swap / Registration,Low,Call Center 141,Resolved,25.6,4
+5418,20240129,4863,EVC Billing Dispute,Medium,WhatsApp Support,Closed,34.0,4
+5419,20260513,485,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.3,4
+5420,20260130,627,Slow Data Speed,Medium,Call Center 141,Resolved,19.2,5
+5421,20240322,2561,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,20.3,4
+5422,20240313,3701,Network Drop / No Signal,Critical,Call Center 141,Open,,
+5423,20260113,2527,EVC Billing Dispute,Low,Call Center 141,Resolved,8.1,5
+5424,20240312,3415,EVC Billing Dispute,Medium,Call Center 141,Resolved,23.5,4
+5425,20260907,469,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5426,20240623,4929,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,17.3,5
+5427,20260715,620,Network Drop / No Signal,Low,WhatsApp Support,Resolved,31.1,4
+5428,20250830,1597,Slow Data Speed,Critical,MyHormuud App,Closed,6.9,5
+5429,20260306,2431,EVC Billing Dispute,Medium,Call Center 141,Resolved,22.8,5
+5430,20240715,4155,Bundle Activation Delay,High,Service Center Walk-in,In Progress,,
+5431,20261109,2067,Network Drop / No Signal,Medium,WhatsApp Support,Open,,
+5432,20260709,3758,EVC Billing Dispute,Low,WhatsApp Support,Open,,
+5433,20261028,1048,Bundle Activation Delay,Low,MyHormuud App,Resolved,26.9,4
+5434,20240922,760,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5435,20260924,4551,Network Drop / No Signal,Medium,Call Center 141,Closed,19.9,3
+5436,20250713,1788,Network Drop / No Signal,Low,WhatsApp Support,In Progress,,
+5437,20261003,218,Bundle Activation Delay,Low,Service Center Walk-in,Resolved,39.1,4
+5438,20240907,825,Slow Data Speed,High,Call Center 141,Resolved,10.4,4
+5439,20250717,4408,Bundle Activation Delay,Medium,Call Center 141,Resolved,23.9,4
+5440,20241008,4754,Network Drop / No Signal,Critical,Service Center Walk-in,Closed,2.5,5
+5441,20260517,1349,Slow Data Speed,Medium,Call Center 141,Resolved,21.1,5
+5442,20240707,3804,Bundle Activation Delay,Medium,Call Center 141,Resolved,19.1,4
+5443,20260311,3740,EVC Billing Dispute,Medium,Call Center 141,Resolved,13.0,4
+5444,20251204,758,Bundle Activation Delay,High,Call Center 141,Resolved,9.9,5
+5445,20260625,3964,Slow Data Speed,Low,Call Center 141,In Progress,,
+5446,20240618,1061,Slow Data Speed,Medium,Call Center 141,Resolved,24.5,4
+5447,20250708,3021,Slow Data Speed,Medium,Service Center Walk-in,Resolved,25.1,5
+5448,20241106,786,Bundle Activation Delay,High,MyHormuud App,Resolved,8.2,5
+5449,20250613,4041,Network Drop / No Signal,Medium,WhatsApp Support,Closed,21.9,4
+5450,20240723,832,Bundle Activation Delay,High,Call Center 141,Resolved,9.2,5
+5451,20250817,3148,Bundle Activation Delay,High,Call Center 141,Resolved,11.3,5
+5452,20240215,2429,Bundle Activation Delay,High,Service Center Walk-in,Resolved,6.9,4
+5453,20250701,3410,Slow Data Speed,Medium,Call Center 141,Resolved,20.3,5
+5454,20261122,2544,Slow Data Speed,Critical,Call Center 141,Resolved,4.2,4
+5455,20260905,3296,Slow Data Speed,Medium,Call Center 141,Resolved,28.8,4
+5456,20260628,886,Slow Data Speed,Low,Call Center 141,Resolved,33.9,3
+5457,20250630,1271,EVC Billing Dispute,Medium,MyHormuud App,Resolved,21.3,5
+5458,20260607,571,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,23.3,4
+5459,20240808,4751,SIM Swap / Registration,Medium,Call Center 141,Resolved,32.9,4
+5460,20241126,2008,Slow Data Speed,High,Call Center 141,Resolved,11.7,5
+5461,20251206,4451,EVC Billing Dispute,Low,Service Center Walk-in,In Progress,,
+5462,20260131,2030,Network Drop / No Signal,High,WhatsApp Support,Open,,
+5463,20240219,4647,Network Drop / No Signal,Low,Service Center Walk-in,Open,,
+5464,20240424,1101,Network Drop / No Signal,High,MyHormuud App,Resolved,12.6,5
+5465,20260715,2451,SIM Swap / Registration,Low,Call Center 141,Closed,57.3,3
+5466,20261024,1700,Slow Data Speed,Medium,WhatsApp Support,Resolved,14.4,5
+5467,20250825,1911,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,3.7,5
+5468,20260424,2428,Slow Data Speed,Medium,WhatsApp Support,Resolved,21.5,5
+5469,20260901,319,SIM Swap / Registration,Medium,Call Center 141,Resolved,11.3,4
+5470,20260608,1021,Bundle Activation Delay,Medium,Call Center 141,Resolved,46.4,2
+5471,20240809,2633,Slow Data Speed,High,Call Center 141,Resolved,14.3,4
+5472,20240920,2555,Bundle Activation Delay,Low,MyHormuud App,In Progress,,
+5473,20250714,962,Network Drop / No Signal,Medium,Call Center 141,Resolved,24.0,3
+5474,20260314,884,EVC Billing Dispute,Medium,Call Center 141,Resolved,29.1,5
+5475,20260830,1705,Bundle Activation Delay,Medium,MyHormuud App,Resolved,33.9,3
+5476,20251113,1396,Bundle Activation Delay,Low,Call Center 141,Resolved,37.9,5
+5477,20261008,970,Slow Data Speed,Low,WhatsApp Support,Resolved,47.3,4
+5478,20260729,548,EVC Billing Dispute,Low,Call Center 141,Closed,32.3,3
+5479,20260706,1823,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,18.8,4
+5480,20260914,1664,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,46.1,3
+5481,20241215,1266,Slow Data Speed,Critical,WhatsApp Support,Resolved,5.2,4
+5482,20260926,2000,Bundle Activation Delay,Medium,MyHormuud App,Resolved,27.8,4
+5483,20250311,1069,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,13.8,5
+5484,20240722,2901,Slow Data Speed,High,WhatsApp Support,Resolved,0.8,5
+5485,20250715,185,Slow Data Speed,Low,WhatsApp Support,Resolved,52.5,2
+5486,20241218,3606,Network Drop / No Signal,Low,Call Center 141,Resolved,44.7,2
+5487,20260731,2601,EVC Billing Dispute,Medium,Call Center 141,Closed,15.8,4
+5488,20260625,568,EVC Billing Dispute,High,WhatsApp Support,Resolved,13.1,4
+5489,20241010,2419,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,21.0,4
+5490,20240130,2801,Slow Data Speed,Medium,MyHormuud App,Closed,17.3,4
+5491,20260305,1897,Network Drop / No Signal,Critical,Call Center 141,In Progress,,
+5492,20260120,2357,Slow Data Speed,Medium,WhatsApp Support,Resolved,5.9,4
+5493,20260119,4185,EVC Billing Dispute,High,Service Center Walk-in,Resolved,13.0,4
+5494,20240903,4051,Bundle Activation Delay,High,Service Center Walk-in,In Progress,,
+5495,20261102,306,SIM Swap / Registration,Critical,Call Center 141,Resolved,5.8,4
+5496,20250829,3705,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,21.8,5
+5497,20261011,3843,Network Drop / No Signal,High,Call Center 141,Closed,10.9,3
+5498,20250305,2240,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5499,20261101,4504,Slow Data Speed,Medium,Call Center 141,Resolved,31.7,4
+5500,20260417,285,Bundle Activation Delay,Low,Call Center 141,Resolved,40.6,4
+5501,20250203,643,Slow Data Speed,Medium,WhatsApp Support,Resolved,22.0,3
+5502,20260909,3995,Network Drop / No Signal,Medium,Call Center 141,Resolved,24.5,3
+5503,20250626,2942,EVC Billing Dispute,High,WhatsApp Support,Closed,11.8,4
+5504,20240419,14,Slow Data Speed,Low,Call Center 141,Resolved,39.1,3
+5505,20241121,4089,Network Drop / No Signal,Low,Call Center 141,In Progress,,
+5506,20260305,1972,Slow Data Speed,Medium,MyHormuud App,Resolved,37.9,3
+5507,20240915,78,Slow Data Speed,Low,Call Center 141,Resolved,46.0,4
+5508,20251209,163,EVC Billing Dispute,Critical,Call Center 141,Resolved,5.7,4
+5509,20260809,3502,Slow Data Speed,Medium,Service Center Walk-in,Resolved,9.9,5
+5510,20250913,4763,Network Drop / No Signal,Low,MyHormuud App,Resolved,41.6,2
+5511,20260902,3351,Slow Data Speed,Critical,WhatsApp Support,Resolved,7.0,4
+5512,20261018,623,SIM Swap / Registration,Low,Call Center 141,Resolved,44.4,2
+5513,20241025,4809,Bundle Activation Delay,Medium,Call Center 141,Closed,22.3,4
+5514,20251025,3078,Network Drop / No Signal,High,Call Center 141,Resolved,6.6,4
+5515,20250906,202,Bundle Activation Delay,High,MyHormuud App,Open,,
+5516,20250123,1973,Network Drop / No Signal,Medium,WhatsApp Support,In Progress,,
+5517,20240816,2189,Network Drop / No Signal,Low,WhatsApp Support,Resolved,13.5,5
+5518,20260529,2226,Bundle Activation Delay,High,Call Center 141,Resolved,8.9,5
+5519,20260814,948,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,21.6,5
+5520,20260628,1746,Network Drop / No Signal,Low,WhatsApp Support,Resolved,6.2,5
+5521,20240305,2440,Slow Data Speed,Low,Call Center 141,Resolved,26.9,3
+5522,20250809,1903,SIM Swap / Registration,Medium,Call Center 141,Resolved,9.3,5
+5523,20260130,3022,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,46.9,3
+5524,20260306,3610,Bundle Activation Delay,Low,MyHormuud App,Resolved,54.5,4
+5525,20250204,1525,Slow Data Speed,High,Service Center Walk-in,Resolved,9.3,4
+5526,20261103,2061,Bundle Activation Delay,Low,Call Center 141,Resolved,26.2,4
+5527,20260531,4497,Bundle Activation Delay,Low,WhatsApp Support,Resolved,23.1,4
+5528,20240421,2033,Bundle Activation Delay,High,Service Center Walk-in,Resolved,10.5,5
+5529,20260215,3685,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,6.8,4
+5530,20250603,2168,Network Drop / No Signal,Medium,Call Center 141,Resolved,30.5,3
+5531,20260609,4880,Network Drop / No Signal,Critical,Call Center 141,In Progress,,
+5532,20260217,4869,Network Drop / No Signal,High,WhatsApp Support,Resolved,13.9,4
+5533,20250324,855,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,19.2,3
+5534,20260117,1581,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,25.4,4
+5535,20260823,1901,SIM Swap / Registration,Low,Call Center 141,Resolved,55.7,3
+5536,20260720,2621,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,31.6,5
+5537,20260924,2088,Slow Data Speed,Low,MyHormuud App,Resolved,26.2,2
+5538,20251220,4547,SIM Swap / Registration,Medium,Call Center 141,Resolved,17.6,4
+5539,20260823,4358,Network Drop / No Signal,Medium,WhatsApp Support,Open,,
+5540,20250903,1781,Network Drop / No Signal,High,Service Center Walk-in,Resolved,17.3,4
+5541,20250301,3757,Network Drop / No Signal,High,Call Center 141,Closed,13.1,4
+5542,20251204,4337,Network Drop / No Signal,Low,Call Center 141,Resolved,16.5,4
+5543,20260429,1483,SIM Swap / Registration,Medium,MyHormuud App,Resolved,21.8,4
+5544,20250826,4775,Slow Data Speed,Medium,Call Center 141,Resolved,23.8,4
+5545,20260423,107,Network Drop / No Signal,High,Call Center 141,Resolved,16.8,4
+5546,20260418,2775,Network Drop / No Signal,Medium,Call Center 141,Resolved,26.8,4
+5547,20251110,2931,Network Drop / No Signal,Medium,WhatsApp Support,Closed,29.2,3
+5548,20240221,990,Network Drop / No Signal,Low,Call Center 141,Resolved,52.9,2
+5549,20260817,2866,EVC Billing Dispute,Low,Call Center 141,Resolved,28.8,4
+5550,20250414,4797,Slow Data Speed,Critical,MyHormuud App,Resolved,5.8,5
+5551,20250909,3916,SIM Swap / Registration,Low,WhatsApp Support,Resolved,26.1,4
+5552,20241222,2990,Bundle Activation Delay,Medium,MyHormuud App,Resolved,22.8,4
+5553,20240206,2877,Slow Data Speed,High,Call Center 141,In Progress,,
+5554,20251011,2746,Network Drop / No Signal,High,MyHormuud App,Resolved,9.7,5
+5555,20240825,4788,Slow Data Speed,Medium,Service Center Walk-in,Closed,29.1,4
+5556,20261014,317,Network Drop / No Signal,Low,Call Center 141,Open,,
+5557,20250620,762,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,24.9,4
+5558,20240119,986,Slow Data Speed,High,Service Center Walk-in,Resolved,11.1,5
+5559,20240330,412,Slow Data Speed,High,Service Center Walk-in,Resolved,14.7,5
+5560,20260325,3675,Network Drop / No Signal,Medium,Call Center 141,Resolved,19.9,5
+5561,20260807,4514,Slow Data Speed,Low,Service Center Walk-in,Open,,
+5562,20260407,3870,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,18.0,4
+5563,20250924,2564,Bundle Activation Delay,Low,MyHormuud App,Closed,31.7,3
+5564,20250429,2787,SIM Swap / Registration,Medium,Call Center 141,In Progress,,
+5565,20261104,2283,Network Drop / No Signal,Low,WhatsApp Support,Resolved,44.9,4
+5566,20261022,3301,SIM Swap / Registration,Medium,Call Center 141,Resolved,20.2,5
+5567,20261125,1114,Bundle Activation Delay,Medium,Call Center 141,Resolved,16.0,4
+5568,20250114,3236,EVC Billing Dispute,High,Call Center 141,Resolved,8.0,5
+5569,20251003,785,EVC Billing Dispute,Medium,Service Center Walk-in,In Progress,,
+5570,20251211,4856,Slow Data Speed,Medium,Call Center 141,Resolved,19.8,3
+5571,20240903,952,Network Drop / No Signal,Medium,Call Center 141,Closed,33.4,3
+5572,20240806,1591,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,27.0,3
+5573,20250414,4913,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,51.6,4
+5574,20241012,2842,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,16.3,5
+5575,20261013,2572,Slow Data Speed,Medium,MyHormuud App,Resolved,12.9,5
+5576,20261008,1106,Slow Data Speed,Low,WhatsApp Support,Closed,49.2,4
+5577,20261116,2620,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,25.3,4
+5578,20260326,3428,Network Drop / No Signal,Low,MyHormuud App,Resolved,39.8,4
+5579,20261020,4935,Bundle Activation Delay,High,Call Center 141,Resolved,4.2,5
+5580,20240715,3869,Slow Data Speed,Low,Service Center Walk-in,Closed,27.0,3
+5581,20240820,1517,Slow Data Speed,High,WhatsApp Support,Resolved,4.9,5
+5582,20260910,3704,Network Drop / No Signal,Medium,Call Center 141,Resolved,14.6,4
+5583,20260908,1286,EVC Billing Dispute,Low,Call Center 141,Resolved,21.1,5
+5584,20251106,2800,Bundle Activation Delay,High,MyHormuud App,Resolved,9.4,4
+5585,20260622,596,Slow Data Speed,Critical,Call Center 141,Resolved,4.5,4
+5586,20251026,1045,Bundle Activation Delay,Critical,WhatsApp Support,Resolved,3.8,5
+5587,20260929,777,Network Drop / No Signal,Low,MyHormuud App,In Progress,,
+5588,20260816,3838,Network Drop / No Signal,High,Service Center Walk-in,Resolved,18.0,5
+5589,20250418,3269,Slow Data Speed,Low,Service Center Walk-in,Resolved,52.1,3
+5590,20261023,2914,Slow Data Speed,Low,WhatsApp Support,Resolved,29.9,3
+5591,20240225,1642,Network Drop / No Signal,Medium,Service Center Walk-in,In Progress,,
+5592,20240818,815,Bundle Activation Delay,Low,Call Center 141,Resolved,37.5,4
+5593,20260411,1400,Slow Data Speed,Low,Service Center Walk-in,Resolved,35.3,5
+5594,20241224,1584,SIM Swap / Registration,Low,WhatsApp Support,Resolved,20.0,4
+5595,20261113,4693,SIM Swap / Registration,Medium,WhatsApp Support,In Progress,,
+5596,20250813,3918,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,34.0,3
+5597,20251102,1684,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5598,20261019,4320,Bundle Activation Delay,Low,WhatsApp Support,Resolved,38.8,4
+5599,20260722,1628,Slow Data Speed,Medium,Call Center 141,Closed,16.5,4
+5600,20260904,511,Network Drop / No Signal,High,Call Center 141,Closed,1.7,5
+5601,20250717,2758,Slow Data Speed,Critical,Call Center 141,Resolved,3.1,5
+5602,20250913,4530,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,19.5,4
+5603,20250313,1162,Slow Data Speed,Medium,WhatsApp Support,Resolved,24.4,4
+5604,20260508,623,Network Drop / No Signal,High,Service Center Walk-in,Resolved,11.9,5
+5605,20260805,4039,Slow Data Speed,Medium,WhatsApp Support,Resolved,16.6,5
+5606,20251223,1036,Slow Data Speed,Critical,Call Center 141,Resolved,4.1,5
+5607,20260105,3237,Slow Data Speed,Low,Call Center 141,Resolved,66.6,1
+5608,20250927,1227,Network Drop / No Signal,Medium,Call Center 141,Resolved,23.5,4
+5609,20261025,2824,Bundle Activation Delay,Critical,Call Center 141,Closed,3.8,4
+5610,20260605,4520,Network Drop / No Signal,High,Call Center 141,Resolved,8.7,5
+5611,20250118,3896,Network Drop / No Signal,Medium,MyHormuud App,Resolved,22.8,3
+5612,20250322,4042,EVC Billing Dispute,Low,WhatsApp Support,Resolved,50.2,3
+5613,20240902,4558,Bundle Activation Delay,High,Call Center 141,Resolved,18.4,4
+5614,20250504,3775,SIM Swap / Registration,Low,Call Center 141,Resolved,13.5,4
+5615,20260501,4149,EVC Billing Dispute,Medium,MyHormuud App,Resolved,19.6,4
+5616,20260812,4512,Slow Data Speed,High,Service Center Walk-in,Closed,10.4,5
+5617,20240206,1967,SIM Swap / Registration,High,Call Center 141,Resolved,11.8,5
+5618,20251130,1164,EVC Billing Dispute,High,Call Center 141,Resolved,11.8,4
+5619,20250108,4032,Slow Data Speed,High,Call Center 141,Resolved,4.5,5
+5620,20260216,2520,Bundle Activation Delay,High,MyHormuud App,Resolved,12.5,4
+5621,20240912,4592,Slow Data Speed,Medium,Call Center 141,Resolved,17.1,4
+5622,20260818,2235,Bundle Activation Delay,Medium,MyHormuud App,In Progress,,
+5623,20260927,2592,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,7.4,5
+5624,20250523,3141,SIM Swap / Registration,Medium,Call Center 141,Resolved,14.9,4
+5625,20260627,2272,EVC Billing Dispute,Low,Call Center 141,Open,,
+5626,20260623,1552,Slow Data Speed,Low,Service Center Walk-in,Resolved,13.2,4
+5627,20240925,2559,EVC Billing Dispute,High,Service Center Walk-in,Closed,14.3,4
+5628,20260717,3871,Slow Data Speed,Critical,WhatsApp Support,Resolved,4.7,5
+5629,20241112,3908,Network Drop / No Signal,Low,WhatsApp Support,Resolved,37.6,3
+5630,20260304,2364,Slow Data Speed,Low,WhatsApp Support,Open,,
+5631,20260121,1837,Slow Data Speed,Critical,MyHormuud App,Open,,
+5632,20261105,206,Slow Data Speed,Medium,WhatsApp Support,Resolved,25.1,5
+5633,20240908,2508,Network Drop / No Signal,High,WhatsApp Support,Resolved,11.1,5
+5634,20250213,832,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,28.3,4
+5635,20250630,3981,Bundle Activation Delay,Low,WhatsApp Support,Resolved,39.3,3
+5636,20261007,4426,SIM Swap / Registration,Medium,Service Center Walk-in,Open,,
+5637,20260413,3797,Slow Data Speed,Medium,Call Center 141,Resolved,17.9,4
+5638,20251208,105,Network Drop / No Signal,Medium,Call Center 141,Closed,15.9,4
+5639,20240609,4530,Network Drop / No Signal,High,WhatsApp Support,Closed,13.0,5
+5640,20240602,1332,Network Drop / No Signal,Medium,Call Center 141,Resolved,18.4,4
+5641,20261120,2090,Slow Data Speed,High,Service Center Walk-in,Open,,
+5642,20241009,1910,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,19.8,4
+5643,20260818,4210,EVC Billing Dispute,Medium,Service Center Walk-in,Closed,31.2,4
+5644,20250927,3906,Network Drop / No Signal,Medium,Call Center 141,Resolved,21.3,4
+5645,20260108,2046,Bundle Activation Delay,Low,Service Center Walk-in,Resolved,7.8,5
+5646,20250913,1595,SIM Swap / Registration,Low,MyHormuud App,Resolved,46.9,3
+5647,20250619,3335,Network Drop / No Signal,Medium,Call Center 141,Closed,17.6,4
+5648,20260622,4128,Slow Data Speed,Medium,Call Center 141,Resolved,25.4,3
+5649,20260808,905,Slow Data Speed,High,Service Center Walk-in,Closed,7.8,5
+5650,20260907,4489,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,20.2,5
+5651,20240301,3903,Network Drop / No Signal,Low,Call Center 141,Resolved,35.9,3
+5652,20250605,3968,SIM Swap / Registration,Medium,MyHormuud App,Closed,36.2,3
+5653,20250422,2580,Slow Data Speed,Critical,WhatsApp Support,In Progress,,
+5654,20261110,3233,Slow Data Speed,High,Call Center 141,Resolved,11.9,4
+5655,20240205,1577,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,27.7,4
+5656,20250120,60,Slow Data Speed,Critical,WhatsApp Support,Open,,
+5657,20250703,65,SIM Swap / Registration,Critical,Call Center 141,Resolved,4.8,5
+5658,20260403,2588,Bundle Activation Delay,Low,Call Center 141,Resolved,22.7,3
+5659,20250713,1151,Slow Data Speed,Medium,Call Center 141,Resolved,34.5,3
+5660,20260112,2470,Slow Data Speed,Medium,Call Center 141,Closed,11.1,4
+5661,20260827,3001,Slow Data Speed,Low,Call Center 141,Resolved,39.0,4
+5662,20261023,3850,Network Drop / No Signal,High,Call Center 141,Open,,
+5663,20260307,708,EVC Billing Dispute,Low,WhatsApp Support,Closed,22.1,5
+5664,20261010,4271,Slow Data Speed,Medium,MyHormuud App,Open,,
+5665,20251224,1456,Slow Data Speed,High,Service Center Walk-in,Resolved,11.5,5
+5666,20250822,4572,Bundle Activation Delay,Medium,Call Center 141,Resolved,20.2,4
+5667,20250929,4411,Network Drop / No Signal,Low,WhatsApp Support,Resolved,34.4,4
+5668,20260820,1823,Bundle Activation Delay,Medium,Call Center 141,In Progress,,
+5669,20240124,4396,Network Drop / No Signal,High,Call Center 141,Resolved,11.0,5
+5670,20241016,4516,Slow Data Speed,High,Call Center 141,Resolved,6.8,5
+5671,20240216,2147,EVC Billing Dispute,High,Call Center 141,Closed,12.7,4
+5672,20250515,3990,Slow Data Speed,Low,Call Center 141,Resolved,42.9,3
+5673,20261103,2945,EVC Billing Dispute,Low,WhatsApp Support,Resolved,47.9,3
+5674,20241225,3159,Network Drop / No Signal,Critical,Service Center Walk-in,Resolved,4.2,4
+5675,20260615,550,Bundle Activation Delay,Medium,MyHormuud App,Resolved,23.3,4
+5676,20260425,4371,EVC Billing Dispute,Medium,Call Center 141,Resolved,16.3,4
+5677,20260215,2604,Slow Data Speed,Low,Call Center 141,Resolved,59.8,3
+5678,20250320,508,Slow Data Speed,Medium,WhatsApp Support,Resolved,26.2,4
+5679,20260825,3620,Bundle Activation Delay,Medium,MyHormuud App,Closed,13.8,4
+5680,20261005,2674,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.8,4
+5681,20251203,3416,Slow Data Speed,Low,Service Center Walk-in,Resolved,11.1,5
+5682,20250919,4168,Slow Data Speed,Low,Call Center 141,Open,,
+5683,20250515,4157,Network Drop / No Signal,High,Service Center Walk-in,Resolved,7.6,4
+5684,20250103,1049,Slow Data Speed,Medium,WhatsApp Support,Closed,25.8,5
+5685,20240506,1959,Network Drop / No Signal,High,Service Center Walk-in,Resolved,14.7,4
+5686,20261006,4457,Network Drop / No Signal,Medium,Call Center 141,Resolved,26.9,4
+5687,20261106,3240,Slow Data Speed,Medium,Call Center 141,Resolved,23.9,4
+5688,20261104,4781,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,5.1,4
+5689,20260312,70,Network Drop / No Signal,Medium,Call Center 141,Closed,27.6,4
+5690,20260710,2576,SIM Swap / Registration,High,Call Center 141,Resolved,8.9,5
+5691,20260119,806,Bundle Activation Delay,High,Call Center 141,Resolved,10.2,4
+5692,20240324,3187,Slow Data Speed,Medium,Call Center 141,Resolved,26.0,4
+5693,20261019,3645,EVC Billing Dispute,Medium,MyHormuud App,Resolved,18.2,4
+5694,20250820,1851,Network Drop / No Signal,Critical,Call Center 141,Closed,5.9,5
+5695,20240123,407,EVC Billing Dispute,Medium,Call Center 141,Resolved,19.9,5
+5696,20251009,2227,Network Drop / No Signal,Medium,Call Center 141,Resolved,23.8,4
+5697,20260912,41,Network Drop / No Signal,High,MyHormuud App,Resolved,11.4,4
+5698,20260805,4771,EVC Billing Dispute,Low,MyHormuud App,Resolved,40.1,3
+5699,20250713,3154,Slow Data Speed,Medium,Call Center 141,Open,,
+5700,20260723,1966,Slow Data Speed,Medium,WhatsApp Support,Resolved,22.1,4
+5701,20250928,2712,Slow Data Speed,Critical,MyHormuud App,In Progress,,
+5702,20251112,1042,Bundle Activation Delay,Low,Call Center 141,Closed,25.0,4
+5703,20240825,2216,Slow Data Speed,Critical,Call Center 141,Closed,1.8,4
+5704,20241224,562,Network Drop / No Signal,Medium,Call Center 141,Open,,
+5705,20240307,32,SIM Swap / Registration,Low,MyHormuud App,Resolved,36.3,4
+5706,20260426,2300,Slow Data Speed,Medium,Call Center 141,Resolved,16.2,5
+5707,20241027,3092,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,31.0,3
+5708,20240701,4846,Bundle Activation Delay,High,Call Center 141,Resolved,15.9,3
+5709,20240215,1740,Network Drop / No Signal,Low,Service Center Walk-in,Closed,38.1,4
+5710,20240901,47,Bundle Activation Delay,Critical,Call Center 141,Resolved,4.8,4
+5711,20250723,4374,Bundle Activation Delay,Low,Service Center Walk-in,Closed,40.6,4
+5712,20240526,693,Network Drop / No Signal,Medium,Call Center 141,Open,,
+5713,20260619,3945,Slow Data Speed,Critical,WhatsApp Support,Resolved,4.7,5
+5714,20260422,1427,EVC Billing Dispute,High,WhatsApp Support,Closed,13.1,4
+5715,20261020,2484,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,13.2,5
+5716,20250408,2994,Slow Data Speed,Low,Call Center 141,Closed,31.4,3
+5717,20260619,1775,Network Drop / No Signal,Low,Call Center 141,Resolved,48.7,3
+5718,20260730,2778,Slow Data Speed,High,Call Center 141,Resolved,11.5,5
+5719,20260626,2847,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,22.9,4
+5720,20250624,707,EVC Billing Dispute,Low,MyHormuud App,Resolved,24.1,4
+5721,20251010,4019,EVC Billing Dispute,High,WhatsApp Support,Resolved,9.4,4
+5722,20241101,1696,SIM Swap / Registration,High,Call Center 141,Closed,15.9,4
+5723,20240925,2357,Network Drop / No Signal,High,Call Center 141,Resolved,12.4,5
+5724,20240326,4693,EVC Billing Dispute,Critical,Call Center 141,Resolved,3.7,5
+5725,20250822,35,Network Drop / No Signal,Low,Call Center 141,Closed,16.9,5
+5726,20250622,4621,SIM Swap / Registration,Medium,Call Center 141,Resolved,20.7,5
+5727,20250820,1184,EVC Billing Dispute,Medium,Call Center 141,Resolved,25.4,4
+5728,20260428,3490,Slow Data Speed,Low,WhatsApp Support,Resolved,34.0,4
+5729,20260221,1781,Network Drop / No Signal,Low,Call Center 141,Resolved,28.7,4
+5730,20260523,979,Slow Data Speed,Low,Service Center Walk-in,Resolved,46.4,4
+5731,20250707,916,Network Drop / No Signal,High,WhatsApp Support,Closed,9.1,5
+5732,20261013,2206,Bundle Activation Delay,High,MyHormuud App,Resolved,7.1,5
+5733,20260806,4096,Slow Data Speed,Medium,Call Center 141,Resolved,27.2,3
+5734,20250617,2508,Slow Data Speed,Medium,WhatsApp Support,Open,,
+5735,20261010,1751,EVC Billing Dispute,Medium,MyHormuud App,Closed,29.8,3
+5736,20260513,2813,Slow Data Speed,Low,WhatsApp Support,Resolved,59.9,3
+5737,20260826,519,Network Drop / No Signal,Medium,Call Center 141,Open,,
+5738,20241126,3552,SIM Swap / Registration,Low,Call Center 141,Resolved,25.9,4
+5739,20250828,1969,Network Drop / No Signal,Medium,Call Center 141,Resolved,21.2,5
+5740,20251020,2646,Slow Data Speed,High,WhatsApp Support,Resolved,12.8,5
+5741,20251204,890,Bundle Activation Delay,Medium,Call Center 141,Resolved,32.5,5
+5742,20250727,2702,EVC Billing Dispute,High,MyHormuud App,Resolved,9.0,5
+5743,20261110,4751,Network Drop / No Signal,Low,WhatsApp Support,Resolved,48.3,4
+5744,20260904,2488,Slow Data Speed,Medium,WhatsApp Support,Resolved,32.7,3
+5745,20241001,4235,EVC Billing Dispute,Low,WhatsApp Support,Resolved,41.9,4
+5746,20260618,4560,Network Drop / No Signal,High,Call Center 141,Resolved,13.6,5
+5747,20260713,2498,SIM Swap / Registration,Low,Call Center 141,Resolved,43.7,4
+5748,20241227,1924,Slow Data Speed,Low,Service Center Walk-in,Resolved,22.2,5
+5749,20251216,4100,Slow Data Speed,Low,Call Center 141,Resolved,29.1,3
+5750,20260911,4604,SIM Swap / Registration,High,WhatsApp Support,Resolved,13.3,4
+5751,20260915,1657,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,16.1,5
+5752,20250408,4601,EVC Billing Dispute,High,Call Center 141,Resolved,9.7,5
+5753,20260712,702,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,25.5,5
+5754,20251223,125,Network Drop / No Signal,Critical,MyHormuud App,Closed,3.3,5
+5755,20260711,421,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,16.4,4
+5756,20251221,953,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,43.0,3
+5757,20250712,2972,Bundle Activation Delay,Medium,Call Center 141,Resolved,20.2,4
+5758,20261012,1967,Slow Data Speed,High,Call Center 141,Resolved,4.4,5
+5759,20251110,4430,SIM Swap / Registration,High,Service Center Walk-in,Resolved,15.7,5
+5760,20240218,1291,Slow Data Speed,Medium,Service Center Walk-in,Resolved,27.3,3
+5761,20261023,3125,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,6.1,5
+5762,20261122,2605,Network Drop / No Signal,Low,MyHormuud App,Resolved,31.1,3
+5763,20241002,670,Slow Data Speed,Critical,Call Center 141,Resolved,4.3,5
+5764,20250701,1638,Network Drop / No Signal,Medium,Call Center 141,Resolved,16.6,5
+5765,20260212,3684,SIM Swap / Registration,High,MyHormuud App,Resolved,12.9,5
+5766,20250118,3309,Slow Data Speed,Medium,MyHormuud App,Resolved,29.7,4
+5767,20240813,4924,Bundle Activation Delay,High,WhatsApp Support,Resolved,14.3,5
+5768,20260608,244,Slow Data Speed,High,Call Center 141,Resolved,13.8,4
+5769,20260118,3891,Slow Data Speed,Low,Call Center 141,Resolved,23.5,5
+5770,20260606,1610,Slow Data Speed,High,Call Center 141,Resolved,9.6,4
+5771,20260823,2753,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,13.1,5
+5772,20240307,3153,Slow Data Speed,Medium,WhatsApp Support,In Progress,,
+5773,20251010,1588,EVC Billing Dispute,High,Call Center 141,In Progress,,
+5774,20250303,3967,Slow Data Speed,Critical,Call Center 141,Resolved,7.1,5
+5775,20241222,4834,Slow Data Speed,Low,Call Center 141,Resolved,34.7,5
+5776,20240511,2162,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,7.1,5
+5777,20261107,4463,Network Drop / No Signal,Medium,MyHormuud App,Closed,20.7,4
+5778,20250413,1957,SIM Swap / Registration,High,Call Center 141,Resolved,12.1,4
+5779,20250107,3288,Slow Data Speed,High,Call Center 141,Resolved,13.9,5
+5780,20260908,3007,Network Drop / No Signal,Medium,Service Center Walk-in,In Progress,,
+5781,20241216,1834,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,19.1,5
+5782,20251216,3340,Bundle Activation Delay,Medium,Call Center 141,Resolved,25.1,5
+5783,20250510,4048,Slow Data Speed,Medium,Call Center 141,Resolved,33.4,5
+5784,20240523,1845,Bundle Activation Delay,Medium,Call Center 141,Closed,8.8,5
+5785,20260820,4951,Slow Data Speed,Medium,WhatsApp Support,Resolved,20.2,4
+5786,20251212,2834,Network Drop / No Signal,Medium,MyHormuud App,Resolved,19.6,4
+5787,20261103,3656,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,32.6,5
+5788,20240818,3637,Bundle Activation Delay,High,WhatsApp Support,Resolved,16.0,5
+5789,20250408,783,Network Drop / No Signal,Low,WhatsApp Support,Resolved,47.8,3
+5790,20250801,3810,SIM Swap / Registration,Critical,Call Center 141,Resolved,6.8,5
+5791,20241216,950,Bundle Activation Delay,Low,MyHormuud App,Resolved,37.1,3
+5792,20261012,4718,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,27.0,4
+5793,20260402,4068,SIM Swap / Registration,High,WhatsApp Support,Open,,
+5794,20260825,739,Slow Data Speed,Low,Call Center 141,Closed,27.6,4
+5795,20260902,1368,Slow Data Speed,Low,Service Center Walk-in,Resolved,36.3,3
+5796,20261028,701,Slow Data Speed,Low,Call Center 141,Resolved,31.8,3
+5797,20250903,215,Slow Data Speed,Medium,WhatsApp Support,Resolved,16.1,4
+5798,20260205,4353,Bundle Activation Delay,Medium,Call Center 141,Resolved,6.4,5
+5799,20261116,1669,Slow Data Speed,Medium,MyHormuud App,Resolved,34.8,3
+5800,20260904,443,Slow Data Speed,Critical,MyHormuud App,Resolved,2.3,4
+5801,20240117,4044,Slow Data Speed,Medium,Call Center 141,In Progress,,
+5802,20250821,2951,Bundle Activation Delay,Low,Call Center 141,Closed,46.1,3
+5803,20260711,2599,Slow Data Speed,Critical,Call Center 141,Resolved,3.0,5
+5804,20240611,507,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,29.8,3
+5805,20260806,2774,Slow Data Speed,Medium,Service Center Walk-in,Resolved,21.6,4
+5806,20260525,1238,Bundle Activation Delay,Critical,Call Center 141,Closed,5.9,5
+5807,20250318,3373,Network Drop / No Signal,Medium,Call Center 141,In Progress,,
+5808,20260712,3614,EVC Billing Dispute,Medium,Call Center 141,Resolved,7.2,5
+5809,20260428,2693,EVC Billing Dispute,Medium,WhatsApp Support,Closed,18.7,5
+5810,20250724,692,Slow Data Speed,High,Service Center Walk-in,Resolved,6.5,5
+5811,20241121,4824,Slow Data Speed,Medium,Call Center 141,Resolved,16.8,4
+5812,20260928,4864,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5813,20261022,4491,Network Drop / No Signal,High,Call Center 141,Resolved,11.4,4
+5814,20260629,2820,Slow Data Speed,Medium,Service Center Walk-in,Resolved,35.8,3
+5815,20260613,3754,Network Drop / No Signal,Low,MyHormuud App,Resolved,36.1,3
+5816,20260917,4432,Slow Data Speed,Critical,Service Center Walk-in,Resolved,4.4,5
+5817,20261114,379,Slow Data Speed,Medium,WhatsApp Support,Resolved,35.8,3
+5818,20250510,4927,Slow Data Speed,Low,WhatsApp Support,Open,,
+5819,20260313,4555,Slow Data Speed,Medium,Call Center 141,Resolved,24.8,4
+5820,20260816,2439,Bundle Activation Delay,Medium,Call Center 141,In Progress,,
+5821,20260806,117,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,4.6,4
+5822,20240510,2168,SIM Swap / Registration,Critical,Call Center 141,Open,,
+5823,20250430,4270,Slow Data Speed,Medium,Call Center 141,Resolved,4.7,5
+5824,20250928,3442,Slow Data Speed,Low,MyHormuud App,Resolved,34.2,3
+5825,20240325,3213,Bundle Activation Delay,Medium,Call Center 141,Resolved,34.3,3
+5826,20260124,3560,EVC Billing Dispute,Medium,MyHormuud App,Resolved,30.4,4
+5827,20240331,4175,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,10.0,4
+5828,20250211,1210,Slow Data Speed,Medium,Call Center 141,Resolved,29.0,4
+5829,20260501,566,Slow Data Speed,Medium,Call Center 141,Closed,24.2,3
+5830,20250725,532,Slow Data Speed,High,WhatsApp Support,Resolved,17.4,5
+5831,20240605,294,Slow Data Speed,High,WhatsApp Support,Open,,
+5832,20260625,2703,Network Drop / No Signal,Medium,Call Center 141,Open,,
+5833,20261105,4131,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,36.9,3
+5834,20250825,2991,Slow Data Speed,Low,Service Center Walk-in,Resolved,58.9,3
+5835,20250324,2997,Network Drop / No Signal,Critical,Service Center Walk-in,Resolved,4.9,5
+5836,20260227,4083,Slow Data Speed,Medium,Call Center 141,Resolved,12.8,5
+5837,20260219,223,EVC Billing Dispute,High,Service Center Walk-in,In Progress,,
+5838,20261020,444,EVC Billing Dispute,High,MyHormuud App,Resolved,17.9,5
+5839,20260525,2812,Slow Data Speed,Low,WhatsApp Support,In Progress,,
+5840,20261114,2361,Network Drop / No Signal,Medium,Call Center 141,Resolved,9.0,4
+5841,20260411,877,Bundle Activation Delay,Medium,MyHormuud App,Resolved,21.4,5
+5842,20251207,576,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,8.6,5
+5843,20241225,4389,Network Drop / No Signal,Medium,MyHormuud App,Resolved,30.3,3
+5844,20240229,117,Slow Data Speed,Medium,Call Center 141,Resolved,21.3,5
+5845,20260426,324,Bundle Activation Delay,Critical,WhatsApp Support,Resolved,5.0,5
+5846,20261122,3043,EVC Billing Dispute,Medium,Call Center 141,Resolved,16.8,4
+5847,20250924,4807,Slow Data Speed,High,Call Center 141,Resolved,15.1,5
+5848,20241211,707,SIM Swap / Registration,High,Service Center Walk-in,Closed,7.4,5
+5849,20250203,4461,Slow Data Speed,Low,Call Center 141,Resolved,33.4,4
+5850,20250307,4575,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,11.6,5
+5851,20240829,2651,Network Drop / No Signal,Medium,Call Center 141,Resolved,18.3,5
+5852,20240415,2247,Network Drop / No Signal,Medium,Call Center 141,Resolved,14.8,4
+5853,20260823,1193,SIM Swap / Registration,Low,WhatsApp Support,Resolved,11.4,3
+5854,20240810,1338,Slow Data Speed,High,Call Center 141,Resolved,9.6,4
+5855,20240825,1794,Bundle Activation Delay,High,Call Center 141,Open,,
+5856,20250830,3292,Slow Data Speed,Medium,WhatsApp Support,Resolved,6.5,4
+5857,20260519,834,Network Drop / No Signal,Low,Call Center 141,Resolved,47.4,3
+5858,20240229,2996,Slow Data Speed,Medium,Service Center Walk-in,Resolved,26.8,4
+5859,20260607,4241,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,24.8,4
+5860,20260410,4259,EVC Billing Dispute,High,Call Center 141,Resolved,5.8,5
+5861,20261124,3070,Network Drop / No Signal,Medium,Call Center 141,Resolved,21.6,5
+5862,20260408,3373,Network Drop / No Signal,Low,Call Center 141,Resolved,27.6,4
+5863,20240122,1294,Network Drop / No Signal,High,Call Center 141,Closed,12.2,4
+5864,20261005,3553,Bundle Activation Delay,Low,Call Center 141,In Progress,,
+5865,20250510,966,Slow Data Speed,High,Call Center 141,Resolved,5.7,5
+5866,20250321,1585,Slow Data Speed,Critical,WhatsApp Support,Resolved,5.2,5
+5867,20241105,3500,Slow Data Speed,High,MyHormuud App,Resolved,14.0,5
+5868,20241104,2837,Network Drop / No Signal,High,Call Center 141,Resolved,9.6,4
+5869,20261002,1818,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,17.1,4
+5870,20250318,2755,Slow Data Speed,Low,Call Center 141,Resolved,21.3,4
+5871,20260714,927,Slow Data Speed,Low,Call Center 141,Resolved,47.3,3
+5872,20241209,2990,EVC Billing Dispute,Medium,Call Center 141,Resolved,19.0,5
+5873,20260328,3900,Slow Data Speed,High,Call Center 141,Open,,
+5874,20250714,910,EVC Billing Dispute,Medium,Call Center 141,Resolved,25.8,4
+5875,20261026,3247,Slow Data Speed,Low,Call Center 141,Resolved,41.9,3
+5876,20261106,4635,SIM Swap / Registration,Medium,MyHormuud App,Resolved,11.6,4
+5877,20250526,3951,Slow Data Speed,Medium,WhatsApp Support,In Progress,,
+5878,20250601,488,Slow Data Speed,Medium,MyHormuud App,Closed,20.3,4
+5879,20261022,4413,Slow Data Speed,Critical,WhatsApp Support,In Progress,,
+5880,20250129,360,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,5.5,4
+5881,20260325,1760,Bundle Activation Delay,Low,Call Center 141,Resolved,39.1,4
+5882,20250528,421,Slow Data Speed,High,Call Center 141,In Progress,,
+5883,20250731,730,EVC Billing Dispute,Critical,Call Center 141,Resolved,3.6,5
+5884,20250109,3433,Network Drop / No Signal,Medium,Call Center 141,Resolved,32.1,4
+5885,20260222,488,Network Drop / No Signal,Low,Service Center Walk-in,Open,,
+5886,20240425,1667,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,25.2,4
+5887,20250529,3304,EVC Billing Dispute,Low,Service Center Walk-in,Resolved,37.1,3
+5888,20240311,956,Network Drop / No Signal,High,Service Center Walk-in,Open,,
+5889,20250724,1769,Bundle Activation Delay,Low,WhatsApp Support,Resolved,28.9,4
+5890,20250615,3582,Slow Data Speed,Medium,Call Center 141,Resolved,1.7,5
+5891,20261114,4137,Network Drop / No Signal,Medium,MyHormuud App,Resolved,21.4,4
+5892,20260521,1858,Slow Data Speed,Medium,MyHormuud App,Resolved,21.8,4
+5893,20250731,4368,Slow Data Speed,High,Call Center 141,Closed,16.0,3
+5894,20250608,371,EVC Billing Dispute,Medium,Call Center 141,Resolved,23.9,3
+5895,20250109,2673,Slow Data Speed,High,WhatsApp Support,Resolved,7.4,5
+5896,20260523,1655,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,22.5,5
+5897,20250909,4800,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,15.0,4
+5898,20240330,2988,Network Drop / No Signal,Medium,Service Center Walk-in,Open,,
+5899,20251021,1848,Slow Data Speed,Medium,MyHormuud App,Open,,
+5900,20260225,3921,Network Drop / No Signal,Low,Call Center 141,Open,,
+5901,20261021,4241,Slow Data Speed,Medium,Service Center Walk-in,Closed,31.7,5
+5902,20241015,1615,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,27.9,4
+5903,20260429,4729,Network Drop / No Signal,Medium,MyHormuud App,Resolved,27.0,3
+5904,20240910,310,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.8,4
+5905,20250829,2628,Slow Data Speed,High,Call Center 141,Open,,
+5906,20250417,4334,Network Drop / No Signal,Medium,Service Center Walk-in,Closed,22.4,3
+5907,20250226,1295,Network Drop / No Signal,Low,Call Center 141,Resolved,28.0,3
+5908,20240818,4998,Slow Data Speed,Medium,Service Center Walk-in,Resolved,12.6,5
+5909,20240318,2111,Network Drop / No Signal,Low,WhatsApp Support,Resolved,32.3,4
+5910,20250426,868,Bundle Activation Delay,Medium,Call Center 141,Open,,
+5911,20240115,562,Slow Data Speed,Low,Call Center 141,Resolved,60.8,3
+5912,20261022,640,Slow Data Speed,Critical,WhatsApp Support,Resolved,3.1,5
+5913,20261103,4292,Bundle Activation Delay,High,WhatsApp Support,Resolved,8.9,4
+5914,20260313,873,Slow Data Speed,Low,MyHormuud App,Resolved,41.6,4
+5915,20240517,4435,SIM Swap / Registration,High,WhatsApp Support,Resolved,10.6,3
+5916,20250206,775,Slow Data Speed,Medium,Service Center Walk-in,Open,,
+5917,20260724,3207,Network Drop / No Signal,High,Service Center Walk-in,Resolved,10.2,5
+5918,20260224,1045,Slow Data Speed,Low,Call Center 141,In Progress,,
+5919,20240905,2877,Network Drop / No Signal,High,WhatsApp Support,Resolved,11.2,5
+5920,20260604,2995,Bundle Activation Delay,Low,Call Center 141,Resolved,39.4,3
+5921,20250129,404,Slow Data Speed,High,WhatsApp Support,Resolved,8.5,5
+5922,20260321,4045,Bundle Activation Delay,High,MyHormuud App,Open,,
+5923,20250915,4636,Bundle Activation Delay,Medium,Service Center Walk-in,Closed,24.1,5
+5924,20240829,1089,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,11.7,5
+5925,20260627,2838,Network Drop / No Signal,Medium,Call Center 141,In Progress,,
+5926,20260805,1451,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,18.2,4
+5927,20251211,288,Slow Data Speed,High,Call Center 141,Resolved,12.4,4
+5928,20250412,2276,EVC Billing Dispute,Critical,Service Center Walk-in,Resolved,4.3,5
+5929,20261103,427,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,11.9,4
+5930,20260531,3345,Slow Data Speed,Low,Call Center 141,In Progress,,
+5931,20250501,2223,Slow Data Speed,Medium,Call Center 141,Open,,
+5932,20260919,2642,EVC Billing Dispute,Critical,WhatsApp Support,Resolved,4.5,5
+5933,20261122,1465,SIM Swap / Registration,Low,MyHormuud App,Resolved,40.4,2
+5934,20240628,73,EVC Billing Dispute,Medium,Call Center 141,Resolved,32.6,4
+5935,20240331,2905,Network Drop / No Signal,Medium,Call Center 141,Resolved,26.8,3
+5936,20240407,4231,Slow Data Speed,Low,Call Center 141,Resolved,40.0,3
+5937,20241129,536,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,17.3,4
+5938,20260308,3129,Slow Data Speed,Low,Service Center Walk-in,Resolved,33.4,4
+5939,20260413,4296,EVC Billing Dispute,High,MyHormuud App,Closed,8.4,5
+5940,20250426,1156,SIM Swap / Registration,Medium,Call Center 141,Resolved,26.5,4
+5941,20251212,1949,Bundle Activation Delay,Medium,Call Center 141,Resolved,20.5,4
+5942,20240916,2642,Network Drop / No Signal,High,Call Center 141,Resolved,13.0,4
+5943,20260325,1796,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,31.1,4
+5944,20261007,1301,EVC Billing Dispute,High,Call Center 141,Open,,
+5945,20251029,4503,Network Drop / No Signal,High,Service Center Walk-in,Closed,10.6,4
+5946,20250501,3762,Slow Data Speed,Low,Service Center Walk-in,Resolved,17.5,4
+5947,20260407,4154,Network Drop / No Signal,Critical,Call Center 141,Resolved,2.7,4
+5948,20241009,2005,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,22.5,4
+5949,20250923,1177,Bundle Activation Delay,Medium,Call Center 141,Resolved,40.4,4
+5950,20260126,3712,Slow Data Speed,Low,MyHormuud App,Resolved,51.3,3
+5951,20260619,1153,Slow Data Speed,High,Call Center 141,Resolved,12.4,5
+5952,20261005,2540,Slow Data Speed,Medium,Call Center 141,In Progress,,
+5953,20250701,640,SIM Swap / Registration,Medium,Call Center 141,Resolved,24.4,4
+5954,20261106,822,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,24.3,5
+5955,20250528,59,Network Drop / No Signal,High,Call Center 141,Resolved,21.7,4
+5956,20260322,2484,Network Drop / No Signal,Low,MyHormuud App,Resolved,37.5,3
+5957,20260612,1348,Network Drop / No Signal,Medium,Call Center 141,Resolved,24.6,5
+5958,20241121,2133,Bundle Activation Delay,Medium,Call Center 141,Resolved,22.4,4
+5959,20260824,3853,Slow Data Speed,Critical,Call Center 141,Resolved,3.6,5
+5960,20260906,3835,Bundle Activation Delay,Medium,MyHormuud App,Resolved,19.0,4
+5961,20250827,4375,Slow Data Speed,High,Service Center Walk-in,Resolved,11.7,4
+5962,20251020,2599,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,15.5,5
+5963,20261010,2955,Network Drop / No Signal,High,WhatsApp Support,Closed,6.8,3
+5964,20240609,3869,Network Drop / No Signal,High,Call Center 141,Resolved,5.3,4
+5965,20260321,2639,EVC Billing Dispute,Medium,Call Center 141,Resolved,11.1,4
+5966,20260318,4747,Bundle Activation Delay,Medium,MyHormuud App,Resolved,21.2,5
+5967,20260202,490,SIM Swap / Registration,Medium,Call Center 141,Resolved,14.7,4
+5968,20251201,4476,Network Drop / No Signal,High,Service Center Walk-in,Resolved,8.7,5
+5969,20260314,2403,Bundle Activation Delay,Low,MyHormuud App,Resolved,42.4,3
+5970,20251210,2708,Slow Data Speed,Medium,WhatsApp Support,Resolved,9.8,4
+5971,20251011,482,Slow Data Speed,Low,Call Center 141,Resolved,49.7,4
+5972,20260615,4062,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,10.4,5
+5973,20250312,3630,Network Drop / No Signal,Medium,Call Center 141,Resolved,11.2,5
+5974,20250607,575,Bundle Activation Delay,High,MyHormuud App,Resolved,9.1,5
+5975,20240221,1717,Bundle Activation Delay,High,Call Center 141,Resolved,13.3,4
+5976,20250326,3154,EVC Billing Dispute,Medium,Call Center 141,Resolved,29.1,4
+5977,20240820,893,Slow Data Speed,Medium,MyHormuud App,Resolved,19.1,5
+5978,20260826,2044,SIM Swap / Registration,Low,MyHormuud App,Resolved,30.0,2
+5979,20251012,3855,EVC Billing Dispute,High,WhatsApp Support,Resolved,6.3,4
+5980,20240914,3568,Network Drop / No Signal,Low,Service Center Walk-in,Open,,
+5981,20260316,1815,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,12.8,5
+5982,20250926,49,Network Drop / No Signal,High,Call Center 141,In Progress,,
+5983,20260428,3213,EVC Billing Dispute,High,Service Center Walk-in,Resolved,5.3,4
+5984,20241212,2143,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,19.7,4
+5985,20240626,593,Bundle Activation Delay,Critical,WhatsApp Support,In Progress,,
+5986,20261117,2388,Bundle Activation Delay,Critical,Service Center Walk-in,Resolved,2.2,5
+5987,20240910,2005,Network Drop / No Signal,Critical,MyHormuud App,Resolved,3.9,5
+5988,20261113,4038,Slow Data Speed,Low,Call Center 141,Resolved,42.2,4
+5989,20250219,4396,Network Drop / No Signal,Medium,Call Center 141,Resolved,17.9,5
+5990,20240826,3036,Slow Data Speed,Medium,WhatsApp Support,Resolved,36.3,3
+5991,20250320,1542,Bundle Activation Delay,Low,Service Center Walk-in,Resolved,24.5,4
+5992,20250826,4147,Network Drop / No Signal,Medium,Call Center 141,Closed,20.3,5
+5993,20241209,340,Network Drop / No Signal,High,Call Center 141,Resolved,3.1,4
+5994,20260816,3037,Network Drop / No Signal,Medium,Call Center 141,Resolved,15.9,5
+5995,20250410,1388,Slow Data Speed,Medium,Call Center 141,Resolved,24.8,4
+5996,20240829,3056,Network Drop / No Signal,Medium,MyHormuud App,Resolved,22.2,4
+5997,20251031,1480,Slow Data Speed,Low,Call Center 141,In Progress,,
+5998,20250311,2137,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,23.1,5
+5999,20240314,3087,Network Drop / No Signal,Critical,Service Center Walk-in,Resolved,5.1,5
+6000,20251115,2502,Slow Data Speed,Low,MyHormuud App,Resolved,33.2,4
+6001,20260327,4447,Network Drop / No Signal,High,Call Center 141,Resolved,7.0,5
+6002,20240105,4109,EVC Billing Dispute,Medium,MyHormuud App,Open,,
+6003,20261029,468,Network Drop / No Signal,Critical,Call Center 141,Resolved,5.1,5
+6004,20250702,4278,Network Drop / No Signal,Low,Call Center 141,Resolved,31.0,4
+6005,20260604,1880,EVC Billing Dispute,Critical,Call Center 141,Resolved,3.4,4
+6006,20250214,3905,Slow Data Speed,High,MyHormuud App,Open,,
+6007,20241121,1005,Network Drop / No Signal,Medium,Call Center 141,Closed,14.9,4
+6008,20250519,953,Slow Data Speed,Medium,WhatsApp Support,Resolved,26.8,4
+6009,20240815,3777,EVC Billing Dispute,Medium,Service Center Walk-in,Closed,10.3,4
+6010,20241116,303,Bundle Activation Delay,High,MyHormuud App,Resolved,6.7,5
+6011,20250322,1612,Network Drop / No Signal,Medium,Call Center 141,Closed,23.5,4
+6012,20240821,502,Network Drop / No Signal,Low,WhatsApp Support,Closed,23.7,3
+6013,20250909,1882,SIM Swap / Registration,Critical,Call Center 141,Resolved,3.8,5
+6014,20261028,3318,Slow Data Speed,Medium,MyHormuud App,Resolved,37.3,4
+6015,20260908,478,Network Drop / No Signal,High,WhatsApp Support,Resolved,5.6,4
+6016,20260410,4593,SIM Swap / Registration,High,MyHormuud App,Resolved,11.3,5
+6017,20250411,400,Slow Data Speed,Low,MyHormuud App,Resolved,30.7,4
+6018,20260324,1286,Slow Data Speed,Low,WhatsApp Support,Resolved,48.6,4
+6019,20250925,1702,EVC Billing Dispute,Medium,Call Center 141,Closed,30.1,3
+6020,20251118,389,Network Drop / No Signal,Critical,Call Center 141,Resolved,5.4,4
+6021,20260224,4521,Slow Data Speed,High,MyHormuud App,Resolved,10.9,5
+6022,20260131,160,Network Drop / No Signal,Low,WhatsApp Support,Resolved,24.5,4
+6023,20260206,573,SIM Swap / Registration,Low,WhatsApp Support,Closed,16.7,4
+6024,20261121,684,Slow Data Speed,Medium,Call Center 141,Resolved,17.2,4
+6025,20261102,2817,Bundle Activation Delay,High,Call Center 141,Resolved,12.4,5
+6026,20261026,3888,Slow Data Speed,Medium,MyHormuud App,Resolved,14.3,4
+6027,20260730,4915,Bundle Activation Delay,Critical,Service Center Walk-in,In Progress,,
+6028,20250727,2423,EVC Billing Dispute,High,Service Center Walk-in,Resolved,9.0,5
+6029,20240204,2006,Network Drop / No Signal,Medium,Call Center 141,Closed,14.7,4
+6030,20240904,990,Bundle Activation Delay,Low,MyHormuud App,Closed,44.3,3
+6031,20260827,2172,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,19.4,3
+6032,20251007,1645,Network Drop / No Signal,Medium,Call Center 141,Closed,19.7,5
+6033,20251106,4129,Bundle Activation Delay,Low,WhatsApp Support,Resolved,35.7,3
+6034,20261012,1240,Slow Data Speed,Critical,Call Center 141,Resolved,3.8,5
+6035,20250803,3914,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,24.0,5
+6036,20250829,3650,Slow Data Speed,Critical,MyHormuud App,Resolved,4.1,5
+6037,20250311,1742,Network Drop / No Signal,Low,Call Center 141,Resolved,3.3,5
+6038,20260105,4588,Network Drop / No Signal,High,MyHormuud App,Resolved,11.8,5
+6039,20260304,1484,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,23.9,4
+6040,20241102,4683,Slow Data Speed,High,Service Center Walk-in,Resolved,13.3,3
+6041,20261110,633,Network Drop / No Signal,Low,Call Center 141,Resolved,34.7,5
+6042,20251110,2789,SIM Swap / Registration,Medium,Call Center 141,Resolved,11.4,5
+6043,20251209,591,Network Drop / No Signal,Low,MyHormuud App,Closed,40.5,3
+6044,20240516,2299,Slow Data Speed,Medium,Service Center Walk-in,Resolved,23.4,4
+6045,20250517,4060,Network Drop / No Signal,Medium,WhatsApp Support,Open,,
+6046,20250714,2733,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,22.4,5
+6047,20240918,4083,Network Drop / No Signal,Low,Call Center 141,Resolved,27.0,3
+6048,20260817,358,Slow Data Speed,Low,MyHormuud App,Resolved,23.0,4
+6049,20250507,4502,SIM Swap / Registration,High,MyHormuud App,Resolved,1.6,5
+6050,20250803,3223,Slow Data Speed,Medium,WhatsApp Support,Resolved,36.1,4
+6051,20260806,421,Slow Data Speed,Medium,WhatsApp Support,Open,,
+6052,20250808,838,Slow Data Speed,Medium,Call Center 141,Resolved,13.7,5
+6053,20240329,3396,Network Drop / No Signal,Low,WhatsApp Support,Resolved,37.7,5
+6054,20250815,257,Bundle Activation Delay,Medium,MyHormuud App,Resolved,21.1,3
+6055,20250804,1883,Bundle Activation Delay,Low,Call Center 141,Resolved,15.0,5
+6056,20251215,4614,EVC Billing Dispute,Critical,WhatsApp Support,Closed,2.4,4
+6057,20250430,3502,EVC Billing Dispute,Medium,Call Center 141,Resolved,33.7,4
+6058,20260406,2480,Slow Data Speed,High,Call Center 141,Closed,10.9,5
+6059,20250823,2090,Network Drop / No Signal,Medium,Call Center 141,In Progress,,
+6060,20260923,3275,Network Drop / No Signal,High,Call Center 141,Resolved,9.5,5
+6061,20260501,4789,EVC Billing Dispute,High,Call Center 141,Resolved,11.4,5
+6062,20260719,339,Network Drop / No Signal,Medium,Call Center 141,In Progress,,
+6063,20250628,4563,Slow Data Speed,Critical,WhatsApp Support,In Progress,,
+6064,20260928,3597,Slow Data Speed,Critical,MyHormuud App,Closed,3.0,5
+6065,20261112,3732,Slow Data Speed,Medium,Call Center 141,Resolved,15.9,5
+6066,20250719,3767,Bundle Activation Delay,High,Service Center Walk-in,In Progress,,
+6067,20250720,4473,Slow Data Speed,Medium,Call Center 141,Open,,
+6068,20240413,4580,Slow Data Speed,Low,WhatsApp Support,In Progress,,
+6069,20260408,4186,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,23.9,4
+6070,20240925,4351,Network Drop / No Signal,Critical,WhatsApp Support,Closed,3.4,5
+6071,20260109,3954,Network Drop / No Signal,Critical,Call Center 141,Resolved,7.6,4
+6072,20260602,461,EVC Billing Dispute,Critical,Call Center 141,In Progress,,
+6073,20240527,1841,Network Drop / No Signal,Low,WhatsApp Support,Resolved,32.5,5
+6074,20260108,4483,Bundle Activation Delay,Low,Service Center Walk-in,Resolved,23.9,4
+6075,20260111,2442,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,25.6,5
+6076,20250320,4878,Bundle Activation Delay,Low,Service Center Walk-in,Open,,
+6077,20260927,1920,EVC Billing Dispute,Low,Call Center 141,In Progress,,
+6078,20240226,1569,Network Drop / No Signal,High,Call Center 141,Resolved,11.5,3
+6079,20261027,3004,Slow Data Speed,Medium,WhatsApp Support,Resolved,20.3,4
+6080,20240603,1850,Slow Data Speed,Medium,Service Center Walk-in,Resolved,17.3,5
+6081,20260819,872,Slow Data Speed,Low,Call Center 141,Resolved,51.1,3
+6082,20260628,3315,SIM Swap / Registration,Low,MyHormuud App,Resolved,33.9,3
+6083,20261121,4147,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,27.4,3
+6084,20241123,4375,Slow Data Speed,Low,Service Center Walk-in,Resolved,73.8,1
+6085,20251228,1846,Network Drop / No Signal,Medium,Call Center 141,Resolved,30.4,3
+6086,20251031,2745,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,17.0,4
+6087,20260509,2623,EVC Billing Dispute,High,MyHormuud App,In Progress,,
+6088,20240529,1216,SIM Swap / Registration,High,Call Center 141,Resolved,9.8,5
+6089,20240216,21,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,25.2,4
+6090,20261006,4846,SIM Swap / Registration,Critical,MyHormuud App,Resolved,5.6,5
+6091,20240311,2174,Slow Data Speed,Low,Service Center Walk-in,Closed,43.3,4
+6092,20240930,641,Network Drop / No Signal,Medium,Call Center 141,Resolved,19.5,5
+6093,20250426,908,Bundle Activation Delay,High,Service Center Walk-in,Resolved,6.7,3
+6094,20260502,3577,Bundle Activation Delay,High,Call Center 141,Resolved,6.6,5
+6095,20251022,3196,Bundle Activation Delay,High,Call Center 141,Open,,
+6096,20260729,2781,EVC Billing Dispute,Critical,Call Center 141,Resolved,0.5,5
+6097,20260103,4319,Bundle Activation Delay,High,Call Center 141,Resolved,18.0,4
+6098,20251012,2796,Network Drop / No Signal,Critical,MyHormuud App,Closed,5.5,5
+6099,20260306,4706,Slow Data Speed,Medium,Call Center 141,Resolved,25.0,4
+6100,20250210,2271,Slow Data Speed,Critical,WhatsApp Support,Resolved,7.5,5
+6101,20250406,1297,Network Drop / No Signal,Medium,Service Center Walk-in,In Progress,,
+6102,20260208,2655,EVC Billing Dispute,Medium,Call Center 141,Resolved,19.5,5
+6103,20250629,3442,Bundle Activation Delay,Medium,WhatsApp Support,In Progress,,
+6104,20251031,3415,Slow Data Speed,Critical,Call Center 141,Closed,6.6,4
+6105,20250621,4636,Network Drop / No Signal,Medium,Call Center 141,Resolved,15.8,5
+6106,20251008,1428,Network Drop / No Signal,High,WhatsApp Support,Resolved,8.9,4
+6107,20240206,4898,EVC Billing Dispute,High,Call Center 141,Resolved,11.6,4
+6108,20251113,4604,Network Drop / No Signal,Medium,Call Center 141,Resolved,4.0,5
+6109,20250815,3136,Slow Data Speed,Medium,Call Center 141,Resolved,20.9,4
+6110,20250223,261,SIM Swap / Registration,Critical,WhatsApp Support,Resolved,6.4,5
+6111,20251015,97,EVC Billing Dispute,High,Service Center Walk-in,Resolved,11.0,5
+6112,20250922,2251,Slow Data Speed,Medium,Call Center 141,Resolved,26.3,4
+6113,20240613,1298,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,23.2,4
+6114,20260610,1275,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,22.6,4
+6115,20260906,3796,Slow Data Speed,High,Call Center 141,Resolved,10.4,5
+6116,20251111,1039,Network Drop / No Signal,Medium,Call Center 141,Resolved,7.2,5
+6117,20250729,1672,Slow Data Speed,High,WhatsApp Support,Resolved,13.4,5
+6118,20260305,4913,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,22.2,4
+6119,20250116,3554,Slow Data Speed,Medium,Call Center 141,Resolved,21.8,4
+6120,20260205,782,Slow Data Speed,Medium,Call Center 141,Resolved,9.9,4
+6121,20240515,2303,EVC Billing Dispute,Low,MyHormuud App,Resolved,22.8,3
+6122,20240229,836,Slow Data Speed,High,Service Center Walk-in,Open,,
+6123,20250620,3475,Network Drop / No Signal,Critical,Call Center 141,Resolved,3.8,5
+6124,20240510,2442,Bundle Activation Delay,Low,MyHormuud App,Resolved,44.4,3
+6125,20241120,1742,EVC Billing Dispute,Medium,Service Center Walk-in,Open,,
+6126,20241029,1886,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,19.2,4
+6127,20260205,4853,Network Drop / No Signal,Medium,Call Center 141,Resolved,20.5,4
+6128,20260319,726,Slow Data Speed,High,WhatsApp Support,Resolved,3.4,5
+6129,20250925,3356,Network Drop / No Signal,Low,Call Center 141,Resolved,41.1,4
+6130,20240713,3347,Slow Data Speed,Low,WhatsApp Support,In Progress,,
+6131,20251219,3053,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,21.4,5
+6132,20250801,3081,Network Drop / No Signal,High,WhatsApp Support,Resolved,3.6,5
+6133,20240103,3998,EVC Billing Dispute,Medium,Service Center Walk-in,In Progress,,
+6134,20241202,1712,Network Drop / No Signal,Critical,MyHormuud App,Resolved,5.4,5
+6135,20241126,3941,EVC Billing Dispute,Low,Call Center 141,Resolved,29.7,4
+6136,20240826,3524,Slow Data Speed,Medium,WhatsApp Support,Resolved,24.2,4
+6137,20261018,3752,Slow Data Speed,High,Service Center Walk-in,Resolved,8.9,5
+6138,20240728,4374,EVC Billing Dispute,High,Call Center 141,Resolved,11.9,5
+6139,20240505,2766,Slow Data Speed,Low,Call Center 141,Resolved,37.0,3
+6140,20260709,4921,Network Drop / No Signal,Medium,Call Center 141,Resolved,23.2,4
+6141,20240802,3605,Bundle Activation Delay,High,Call Center 141,Open,,
+6142,20240830,4556,Slow Data Speed,Medium,Service Center Walk-in,Resolved,7.0,5
+6143,20240903,4846,Slow Data Speed,High,Call Center 141,Resolved,9.6,3
+6144,20241001,732,Slow Data Speed,Medium,Call Center 141,Resolved,26.7,4
+6145,20240823,305,Slow Data Speed,Critical,Call Center 141,Resolved,2.5,5
+6146,20260112,756,Slow Data Speed,High,Call Center 141,Resolved,13.4,3
+6147,20241031,3562,Network Drop / No Signal,High,Call Center 141,Open,,
+6148,20250924,2709,Network Drop / No Signal,High,MyHormuud App,Resolved,12.1,4
+6149,20260521,1065,Bundle Activation Delay,Medium,Call Center 141,Closed,20.6,3
+6150,20240129,2333,Bundle Activation Delay,Medium,Call Center 141,Resolved,18.0,5
+6151,20240919,4003,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,24.7,3
+6152,20260605,1602,Slow Data Speed,Medium,Call Center 141,Open,,
+6153,20251210,1010,SIM Swap / Registration,Medium,Call Center 141,Resolved,13.4,4
+6154,20260517,4598,Bundle Activation Delay,Medium,Call Center 141,Resolved,2.3,5
+6155,20260206,4965,Network Drop / No Signal,Medium,Service Center Walk-in,Closed,21.6,5
+6156,20261112,4047,Slow Data Speed,High,WhatsApp Support,Resolved,12.0,5
+6157,20251018,3983,Slow Data Speed,Medium,WhatsApp Support,Resolved,18.8,5
+6158,20250716,4178,Bundle Activation Delay,Medium,Call Center 141,Closed,25.3,4
+6159,20260828,1754,Slow Data Speed,Medium,Call Center 141,Closed,34.3,4
+6160,20260215,1052,EVC Billing Dispute,High,Call Center 141,Open,,
+6161,20260731,1193,Network Drop / No Signal,Medium,Call Center 141,Resolved,37.4,4
+6162,20250211,359,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,19.3,4
+6163,20250919,2371,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,12.6,5
+6164,20250719,3753,EVC Billing Dispute,Low,Call Center 141,Open,,
+6165,20260825,4146,SIM Swap / Registration,Low,Call Center 141,In Progress,,
+6166,20261118,4157,EVC Billing Dispute,Low,Call Center 141,Resolved,69.7,2
+6167,20261119,4546,SIM Swap / Registration,Low,WhatsApp Support,Closed,36.5,3
+6168,20260824,442,Bundle Activation Delay,Medium,Call Center 141,Resolved,19.9,4
+6169,20260808,151,Network Drop / No Signal,Medium,Service Center Walk-in,Resolved,17.5,4
+6170,20251018,3716,EVC Billing Dispute,Low,Call Center 141,Closed,38.3,4
+6171,20261008,3384,EVC Billing Dispute,High,Call Center 141,In Progress,,
+6172,20260709,4223,Slow Data Speed,Critical,WhatsApp Support,Resolved,3.5,5
+6173,20260324,3206,Slow Data Speed,Medium,MyHormuud App,Resolved,33.9,4
+6174,20260814,4786,EVC Billing Dispute,Medium,WhatsApp Support,Resolved,10.6,5
+6175,20260226,4223,Network Drop / No Signal,Low,WhatsApp Support,Closed,42.8,3
+6176,20260904,2879,Network Drop / No Signal,High,Call Center 141,Resolved,10.6,3
+6177,20240513,2581,EVC Billing Dispute,Medium,Call Center 141,Closed,16.1,4
+6178,20261105,4123,Slow Data Speed,Low,Call Center 141,Resolved,18.3,5
+6179,20240903,3712,EVC Billing Dispute,Low,Call Center 141,Closed,34.1,4
+6180,20260925,3954,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,21.3,4
+6181,20260521,2548,Slow Data Speed,Medium,WhatsApp Support,Resolved,17.8,4
+6182,20260709,761,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,19.8,5
+6183,20261120,763,SIM Swap / Registration,Low,MyHormuud App,Open,,
+6184,20261028,4776,Bundle Activation Delay,High,WhatsApp Support,Closed,14.0,4
+6185,20260831,4769,Slow Data Speed,Medium,WhatsApp Support,Open,,
+6186,20250210,3748,Network Drop / No Signal,High,WhatsApp Support,Resolved,12.1,5
+6187,20260601,4424,SIM Swap / Registration,Low,Call Center 141,Closed,55.7,3
+6188,20260427,3682,EVC Billing Dispute,Low,Call Center 141,Closed,36.1,3
+6189,20250120,3705,Slow Data Speed,Medium,MyHormuud App,Resolved,25.6,3
+6190,20260922,1136,Network Drop / No Signal,High,WhatsApp Support,Resolved,7.4,5
+6191,20260915,4131,Slow Data Speed,Critical,Call Center 141,Resolved,4.0,4
+6192,20260913,4546,Network Drop / No Signal,Medium,Call Center 141,Resolved,32.5,3
+6193,20260613,3007,Bundle Activation Delay,Low,WhatsApp Support,Open,,
+6194,20260729,2591,Slow Data Speed,Critical,Call Center 141,Resolved,5.4,5
+6195,20260111,1887,Slow Data Speed,High,MyHormuud App,Resolved,12.6,5
+6196,20250619,1693,Bundle Activation Delay,High,WhatsApp Support,Resolved,9.5,4
+6197,20260405,350,Bundle Activation Delay,Medium,MyHormuud App,Resolved,33.6,5
+6198,20241114,3709,EVC Billing Dispute,Critical,Call Center 141,Resolved,4.4,4
+6199,20250419,4493,Slow Data Speed,Medium,WhatsApp Support,Resolved,9.6,5
+6200,20240330,3829,Network Drop / No Signal,Critical,MyHormuud App,Resolved,1.9,5
+6201,20260819,2975,Slow Data Speed,Low,WhatsApp Support,Resolved,12.1,3
+6202,20260531,1537,EVC Billing Dispute,Medium,Call Center 141,Closed,36.2,3
+6203,20250323,539,Slow Data Speed,Medium,Call Center 141,Resolved,5.1,5
+6204,20260903,4615,SIM Swap / Registration,Low,Call Center 141,Resolved,51.9,3
+6205,20260823,4791,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,29.2,3
+6206,20260806,1577,Network Drop / No Signal,Critical,WhatsApp Support,Resolved,4.5,5
+6207,20250616,2215,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,18.6,4
+6208,20251015,2603,Slow Data Speed,Medium,Call Center 141,Open,,
+6209,20250828,1039,SIM Swap / Registration,Low,Call Center 141,Closed,34.5,4
+6210,20260420,3027,Slow Data Speed,Medium,Call Center 141,Resolved,24.9,4
+6211,20240225,1478,Bundle Activation Delay,High,Service Center Walk-in,Closed,7.7,4
+6212,20260830,1953,Network Drop / No Signal,Medium,Call Center 141,Resolved,28.7,4
+6213,20250913,872,Slow Data Speed,Medium,Call Center 141,Resolved,23.0,3
+6214,20250329,443,Network Drop / No Signal,Low,Call Center 141,Resolved,35.8,4
+6215,20260623,2067,Bundle Activation Delay,Low,Call Center 141,Closed,50.0,4
+6216,20260501,3316,Bundle Activation Delay,Medium,MyHormuud App,Resolved,21.0,4
+6217,20261015,11,EVC Billing Dispute,High,WhatsApp Support,Resolved,16.3,4
+6218,20251009,3834,Slow Data Speed,Low,Service Center Walk-in,Resolved,59.7,3
+6219,20261024,4307,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,28.7,4
+6220,20260716,1737,Bundle Activation Delay,High,WhatsApp Support,Resolved,4.9,5
+6221,20250719,4221,Slow Data Speed,High,WhatsApp Support,Open,,
+6222,20260329,3016,Network Drop / No Signal,High,MyHormuud App,Resolved,8.5,5
+6223,20260814,3159,Network Drop / No Signal,High,Call Center 141,Resolved,12.9,4
+6224,20260409,4873,Slow Data Speed,Low,Call Center 141,Resolved,23.3,3
+6225,20260906,299,SIM Swap / Registration,Medium,Call Center 141,Resolved,23.0,4
+6226,20240728,1035,Slow Data Speed,Medium,Call Center 141,Resolved,32.9,3
+6227,20250520,873,Network Drop / No Signal,High,Call Center 141,Open,,
+6228,20260214,115,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,33.6,4
+6229,20240305,601,Network Drop / No Signal,Low,Call Center 141,Resolved,49.4,3
+6230,20241119,1074,Slow Data Speed,Low,Call Center 141,Resolved,28.5,3
+6231,20241025,691,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,19.0,5
+6232,20250915,316,Bundle Activation Delay,Low,WhatsApp Support,Resolved,48.3,3
+6233,20240717,2158,Slow Data Speed,Critical,WhatsApp Support,Resolved,5.8,4
+6234,20240223,3601,Slow Data Speed,Medium,WhatsApp Support,Resolved,18.4,5
+6235,20240206,3094,Slow Data Speed,Medium,MyHormuud App,Resolved,40.8,3
+6236,20250102,2409,Bundle Activation Delay,Medium,Call Center 141,Resolved,28.7,3
+6237,20240620,871,Network Drop / No Signal,High,Service Center Walk-in,Open,,
+6238,20240608,3295,Network Drop / No Signal,Medium,MyHormuud App,Resolved,14.0,4
+6239,20250421,1659,Slow Data Speed,Low,Call Center 141,Resolved,26.1,4
+6240,20250806,362,Bundle Activation Delay,Medium,Call Center 141,Resolved,29.9,3
+6241,20240317,3045,SIM Swap / Registration,Low,Call Center 141,Closed,34.2,4
+6242,20240429,50,Network Drop / No Signal,Medium,Call Center 141,Resolved,26.3,4
+6243,20260802,4035,Network Drop / No Signal,Medium,Call Center 141,Resolved,24.4,4
+6244,20261116,1541,Bundle Activation Delay,Low,MyHormuud App,Resolved,31.7,3
+6245,20260905,529,Bundle Activation Delay,Low,WhatsApp Support,Resolved,28.5,5
+6246,20260917,3716,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,25.4,3
+6247,20261125,3244,Network Drop / No Signal,High,Call Center 141,Resolved,7.4,5
+6248,20250425,4220,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,11.6,5
+6249,20260131,1995,Network Drop / No Signal,Low,WhatsApp Support,Resolved,27.1,4
+6250,20240706,461,Slow Data Speed,Low,Call Center 141,Resolved,36.1,4
+6251,20250708,107,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,16.1,4
+6252,20260622,3347,Slow Data Speed,High,Call Center 141,In Progress,,
+6253,20250911,2046,Slow Data Speed,Medium,Call Center 141,Resolved,8.0,5
+6254,20240119,3602,Slow Data Speed,Critical,Call Center 141,Resolved,6.0,4
+6255,20250905,1869,Slow Data Speed,High,Call Center 141,Resolved,5.2,5
+6256,20251102,924,Slow Data Speed,High,MyHormuud App,Resolved,11.4,4
+6257,20260610,4656,EVC Billing Dispute,Low,Service Center Walk-in,In Progress,,
+6258,20260926,244,Slow Data Speed,High,WhatsApp Support,Resolved,8.6,4
+6259,20241112,2688,Slow Data Speed,High,Call Center 141,Resolved,15.3,5
+6260,20240429,1528,Network Drop / No Signal,Medium,MyHormuud App,Resolved,29.0,4
+6261,20250925,3510,Network Drop / No Signal,Low,WhatsApp Support,Open,,
+6262,20251222,1692,EVC Billing Dispute,Medium,Call Center 141,Resolved,33.6,3
+6263,20260730,478,Slow Data Speed,High,WhatsApp Support,Closed,13.8,5
+6264,20260109,2941,Slow Data Speed,Medium,Call Center 141,Resolved,18.0,4
+6265,20240207,4026,Bundle Activation Delay,Medium,MyHormuud App,Resolved,14.8,5
+6266,20250101,3226,Slow Data Speed,Low,Call Center 141,Closed,42.6,2
+6267,20251219,2912,Bundle Activation Delay,Low,WhatsApp Support,In Progress,,
+6268,20240422,1097,Bundle Activation Delay,Low,WhatsApp Support,Resolved,12.1,5
+6269,20260605,4771,EVC Billing Dispute,Medium,WhatsApp Support,Closed,21.3,4
+6270,20260516,4106,Slow Data Speed,Medium,MyHormuud App,Resolved,20.9,4
+6271,20240403,685,Slow Data Speed,Medium,Call Center 141,Resolved,25.4,4
+6272,20260527,94,Network Drop / No Signal,Medium,Call Center 141,Resolved,11.7,5
+6273,20250926,2328,Bundle Activation Delay,High,Call Center 141,Resolved,13.4,5
+6274,20261003,4457,Network Drop / No Signal,High,Service Center Walk-in,Resolved,14.2,5
+6275,20261019,1756,Slow Data Speed,High,Call Center 141,Resolved,11.7,5
+6276,20250821,1023,Slow Data Speed,High,Call Center 141,Resolved,9.4,4
+6277,20241105,563,EVC Billing Dispute,Low,Call Center 141,In Progress,,
+6278,20250525,2410,Slow Data Speed,Low,Call Center 141,Closed,43.2,3
+6279,20251002,3386,Slow Data Speed,Low,Call Center 141,Resolved,37.5,3
+6280,20260503,2187,Bundle Activation Delay,Medium,Call Center 141,Resolved,22.5,4
+6281,20260218,4994,Slow Data Speed,High,Call Center 141,Resolved,6.6,4
+6282,20260820,4023,Network Drop / No Signal,High,Call Center 141,Resolved,10.4,3
+6283,20250722,1019,Bundle Activation Delay,Medium,WhatsApp Support,Resolved,21.3,3
+6284,20260322,493,SIM Swap / Registration,High,Service Center Walk-in,Resolved,10.8,5
+6285,20260628,2726,EVC Billing Dispute,Medium,WhatsApp Support,Closed,21.3,4
+6286,20250613,1204,Slow Data Speed,Low,WhatsApp Support,Resolved,17.2,5
+6287,20251106,3608,Slow Data Speed,Low,Call Center 141,Resolved,39.0,4
+6288,20260116,2023,EVC Billing Dispute,High,MyHormuud App,Closed,9.3,5
+6289,20250311,1889,Bundle Activation Delay,High,Service Center Walk-in,In Progress,,
+6290,20250221,442,EVC Billing Dispute,High,Service Center Walk-in,Resolved,9.8,5
+6291,20250527,21,Network Drop / No Signal,High,Call Center 141,Resolved,1.1,5
+6292,20260118,4552,Bundle Activation Delay,Medium,WhatsApp Support,Closed,14.3,5
+6293,20260325,2047,Slow Data Speed,High,Call Center 141,Resolved,11.1,5
+6294,20240727,4097,Network Drop / No Signal,Critical,Service Center Walk-in,Resolved,4.0,4
+6295,20251203,3737,Slow Data Speed,Medium,MyHormuud App,Resolved,25.5,3
+6296,20251228,2669,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,34.4,4
+6297,20250320,3826,EVC Billing Dispute,Critical,Call Center 141,Resolved,3.1,4
+6298,20260813,1785,Bundle Activation Delay,Critical,WhatsApp Support,Closed,5.8,5
+6299,20250721,4266,Slow Data Speed,Low,WhatsApp Support,In Progress,,
+6300,20240518,51,Network Drop / No Signal,High,Call Center 141,Closed,6.1,4
+6301,20260223,3948,SIM Swap / Registration,High,Call Center 141,Open,,
+6302,20261119,1431,SIM Swap / Registration,Critical,Call Center 141,Resolved,4.6,3
+6303,20260305,2190,Slow Data Speed,Critical,MyHormuud App,Resolved,5.6,4
+6304,20260522,2428,EVC Billing Dispute,Medium,Call Center 141,Resolved,22.9,4
+6305,20240807,1989,Network Drop / No Signal,Low,Call Center 141,Open,,
+6306,20241225,353,Slow Data Speed,Medium,WhatsApp Support,Resolved,23.3,5
+6307,20241016,1042,Slow Data Speed,Medium,Call Center 141,Closed,22.3,4
+6308,20251215,254,Bundle Activation Delay,High,Call Center 141,Resolved,6.9,4
+6309,20250622,3201,Slow Data Speed,Low,WhatsApp Support,Resolved,41.3,4
+6310,20260801,2513,Slow Data Speed,High,Call Center 141,Resolved,13.2,4
+6311,20260826,3936,EVC Billing Dispute,Low,Call Center 141,Resolved,30.4,5
+6312,20260626,300,Bundle Activation Delay,High,WhatsApp Support,Resolved,6.2,5
+6313,20250922,972,Bundle Activation Delay,Medium,Service Center Walk-in,Resolved,31.0,4
+6314,20260616,2812,Slow Data Speed,Medium,WhatsApp Support,Open,,
+6315,20260326,2166,Slow Data Speed,Critical,Call Center 141,Resolved,3.9,4
+6316,20250125,4285,Slow Data Speed,High,Service Center Walk-in,Resolved,7.9,5
+6317,20241027,2725,Network Drop / No Signal,Medium,WhatsApp Support,Open,,
+6318,20260106,517,Slow Data Speed,Low,WhatsApp Support,Resolved,34.7,4
+6319,20250903,1092,SIM Swap / Registration,High,WhatsApp Support,Closed,11.0,4
+6320,20261009,4529,Slow Data Speed,High,Service Center Walk-in,Resolved,7.5,5
+6321,20250720,4291,EVC Billing Dispute,High,Service Center Walk-in,In Progress,,
+6322,20261007,4553,Network Drop / No Signal,High,Call Center 141,Resolved,10.8,5
+6323,20251126,2376,Network Drop / No Signal,Low,Service Center Walk-in,Resolved,47.6,2
+6324,20250509,1332,Network Drop / No Signal,Low,Service Center Walk-in,Open,,
+6325,20260606,4886,Network Drop / No Signal,Low,MyHormuud App,Resolved,0.5,5
+6326,20260815,345,Slow Data Speed,High,WhatsApp Support,Resolved,11.0,5
+6327,20260507,2674,Slow Data Speed,High,Call Center 141,Resolved,9.8,5
+6328,20260802,4502,Bundle Activation Delay,Medium,Call Center 141,Open,,
+6329,20260527,630,Slow Data Speed,Low,Call Center 141,Open,,
+6330,20250130,2301,Slow Data Speed,Medium,WhatsApp Support,Resolved,27.8,4
+6331,20250831,3971,Network Drop / No Signal,High,WhatsApp Support,Open,,
+6332,20240104,2588,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,32.9,3
+6333,20251009,1472,Bundle Activation Delay,Medium,Call Center 141,Resolved,43.6,3
+6334,20241120,1155,Network Drop / No Signal,Low,Call Center 141,Closed,44.9,4
+6335,20250406,1715,EVC Billing Dispute,High,WhatsApp Support,In Progress,,
+6336,20250811,1830,Bundle Activation Delay,Medium,Call Center 141,In Progress,,
+6337,20260415,735,Slow Data Speed,Low,Call Center 141,In Progress,,
+6338,20260121,2734,Slow Data Speed,Medium,Call Center 141,Open,,
+6339,20260108,3884,Bundle Activation Delay,Medium,Call Center 141,Resolved,12.8,4
+6340,20260512,3247,Slow Data Speed,Medium,Service Center Walk-in,Resolved,23.2,3
+6341,20250608,2071,Network Drop / No Signal,Medium,WhatsApp Support,Resolved,23.5,4
+6342,20251218,1413,Network Drop / No Signal,Low,MyHormuud App,In Progress,,
+6343,20251208,2652,Bundle Activation Delay,High,Call Center 141,Resolved,13.4,4
+6344,20260530,3227,SIM Swap / Registration,Low,Call Center 141,Resolved,24.3,3
+6345,20260523,1705,Slow Data Speed,Critical,WhatsApp Support,Open,,
+6346,20260407,1347,Network Drop / No Signal,Low,Call Center 141,Resolved,59.9,1
+6347,20250909,2884,Network Drop / No Signal,Critical,Call Center 141,Resolved,5.2,5
+6348,20260503,847,Slow Data Speed,Medium,Call Center 141,Resolved,34.4,4
+6349,20250622,3672,Slow Data Speed,High,Call Center 141,Resolved,9.4,4
+6350,20260513,4306,SIM Swap / Registration,Medium,WhatsApp Support,Resolved,24.2,4
+6351,20261002,2662,EVC Billing Dispute,Medium,Service Center Walk-in,Resolved,26.0,3
+6352,20250523,3856,Network Drop / No Signal,Low,Call Center 141,Resolved,37.7,3
+6353,20250401,4022,SIM Swap / Registration,Medium,Call Center 141,Resolved,17.1,4
+6354,20261015,2530,Network Drop / No Signal,Medium,WhatsApp Support,Open,,
+6355,20261020,4040,Bundle Activation Delay,Low,MyHormuud App,Resolved,44.1,3
+6356,20240814,4428,EVC Billing Dispute,High,Call Center 141,Resolved,11.2,5
+6357,20250115,450,Slow Data Speed,Medium,Call Center 141,Resolved,22.5,5
+6358,20240728,4370,Bundle Activation Delay,Medium,WhatsApp Support,Closed,21.7,4
+6359,20240611,2998,Bundle Activation Delay,Low,WhatsApp Support,Resolved,25.6,4
+6360,20260504,2876,Slow Data Speed,Low,Call Center 141,Resolved,30.6,4
+6361,20240712,1258,Bundle Activation Delay,Medium,Call Center 141,Resolved,19.9,5
+6362,20260529,625,Network Drop / No Signal,High,Call Center 141,Open,,
+6363,20251126,3528,Slow Data Speed,Medium,WhatsApp Support,Closed,9.8,5
+6364,20240624,4013,Network Drop / No Signal,Low,Call Center 141,Resolved,39.9,3
+6365,20260601,3006,Network Drop / No Signal,High,Call Center 141,Resolved,15.5,2
+6366,20260425,3417,SIM Swap / Registration,Low,MyHormuud App,Resolved,39.0,4
+6367,20261104,1015,SIM Swap / Registration,Medium,Call Center 141,Resolved,36.0,4
+6368,20260305,2290,Slow Data Speed,Medium,Call Center 141,Resolved,19.0,5
+6369,20260202,1832,Network Drop / No Signal,Low,MyHormuud App,Resolved,34.1,3
+6370,20250308,4881,Network Drop / No Signal,Critical,WhatsApp Support,Closed,3.4,4
+6371,20260322,3786,SIM Swap / Registration,Medium,Call Center 141,In Progress,,
+6372,20250917,3051,Slow Data Speed,Medium,Call Center 141,Resolved,11.5,4
+6373,20260819,4432,Network Drop / No Signal,Medium,Call Center 141,Resolved,25.8,5
+6374,20240317,1349,Slow Data Speed,Medium,WhatsApp Support,Resolved,19.7,3
+6375,20261004,1,Slow Data Speed,Low,WhatsApp Support,Resolved,25.0,5
+6376,20240529,22,Bundle Activation Delay,High,Call Center 141,Resolved,9.7,5
+6377,20251004,1272,Bundle Activation Delay,Critical,Call Center 141,Resolved,3.8,5
+6378,20261123,385,SIM Swap / Registration,Medium,Service Center Walk-in,Resolved,29.0,4
+6379,20260124,1152,EVC Billing Dispute,High,WhatsApp Support,Resolved,14.8,4
+6380,20251007,4563,EVC Billing Dispute,Medium,MyHormuud App,Resolved,32.5,4
+6381,20260105,2434,Bundle Activation Delay,Low,Call Center 141,In Progress,,
+6382,20260627,4413,EVC Billing Dispute,Medium,Call Center 141,Resolved,10.4,5
+6383,20240501,2928,EVC Billing Dispute,Low,MyHormuud App,Resolved,26.6,4
+6384,20260807,4911,Slow Data Speed,High,WhatsApp Support,Resolved,13.1,5
+6385,20250711,2862,Slow Data Speed,High,Service Center Walk-in,Resolved,8.3,5
+6386,20250120,2037,Bundle Activation Delay,Low,Call Center 141,Resolved,42.8,3
+6387,20250821,258,Network Drop / No Signal,Low,WhatsApp Support,Resolved,39.7,3
+6388,20260520,3807,Network Drop / No Signal,High,Call Center 141,Resolved,10.3,5
+6389,20260327,1256,Slow Data Speed,Medium,Call Center 141,Resolved,21.7,4
+6390,20260222,3395,EVC Billing Dispute,Critical,Call Center 141,Resolved,5.3,5
+6391,20261106,1780,Bundle Activation Delay,Low,Call Center 141,Open,,
+6392,20250215,272,Bundle Activation Delay,High,Call Center 141,Resolved,7.1,5
+6393,20260321,2046,Bundle Activation Delay,Medium,Call Center 141,Resolved,13.3,5
+6394,20250525,4919,Network Drop / No Signal,Medium,Call Center 141,Resolved,4.0,5
+6395,20250601,4990,EVC Billing Dispute,Medium,Service Center Walk-in,Closed,24.5,4
+6396,20240513,3849,Slow Data Speed,High,Service Center Walk-in,Resolved,13.4,4
+6397,20261003,414,Bundle Activation Delay,Low,Service Center Walk-in,Resolved,39.2,2
+6398,20250108,1080,Network Drop / No Signal,Medium,Call Center 141,Resolved,35.6,2
+6399,20260313,575,Network Drop / No Signal,High,Call Center 141,Resolved,15.8,4
+6400,20261029,1640,Bundle Activation Delay,Medium,Call Center 141,In Progress,,

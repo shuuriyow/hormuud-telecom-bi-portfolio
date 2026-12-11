@@ -1,0 +1,116 @@
+// ============================================================================
+// HORMUUD TELECOM DATA ANALYTICS & BI PORTFOLIO PROJECT
+// File: Hormuud_Telecom_DAX_Measures.dax
+// Purpose: Copy-paste DAX measures organized by Dashboard Page
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// TABLE: _Measures (Create a blank table via Home -> Enter Data -> Name: _Measures)
+// ----------------------------------------------------------------------------
+
+// === PAGE 1: EXECUTIVE OVERVIEW ===
+
+Total Revenue = 
+CALCULATE(
+    SUM(FactTransaction[total_amount_usd]),
+    FactTransaction[transaction_status] = "Completed"
+)
+
+Total Transactions = 
+COUNTROWS(FactTransaction)
+
+Completed Transactions = 
+CALCULATE(
+    COUNTROWS(FactTransaction),
+    FactTransaction[transaction_status] = "Completed"
+)
+
+Transaction Success Rate % = 
+DIVIDE([Completed Transactions], [Total Transactions], 0)
+
+Unique Customers = 
+CALCULATE(
+    DISTINCTCOUNT(FactTransaction[customer_id]),
+    FactTransaction[transaction_status] = "Completed"
+)
+
+Average Revenue Per Transaction = 
+DIVIDE([Total Revenue], [Completed Transactions], 0)
+
+Revenue MoM % = 
+VAR CurrentMonthRev = [Total Revenue]
+VAR PrevMonthRev = CALCULATE([Total Revenue], DATEADD(DimDate[full_date], -1, MONTH))
+RETURN
+DIVIDE(CurrentMonthRev - PrevMonthRev, PrevMonthRev, 0)
+
+// === PAGE 2: CUSTOMER ANALYTICS ===
+
+Total Registered Customers = 
+COUNTROWS(DimCustomer)
+
+Active Customers = 
+CALCULATE(
+    COUNTROWS(DimCustomer),
+    DimCustomer[account_status] = "Active"
+)
+
+Inactive Customers = 
+CALCULATE(
+    COUNTROWS(DimCustomer),
+    DimCustomer[account_status] <> "Active"
+)
+
+Active Customer Rate % = 
+DIVIDE([Active Customers], [Total Registered Customers], 0)
+
+ARPU (USD) = 
+DIVIDE([Total Revenue], [Total Registered Customers], 0)
+
+Avg Purchases Per Buyer = 
+DIVIDE([Completed Transactions], [Unique Customers], 0)
+
+// === PAGE 3: CUSTOMER EXPERIENCE ===
+
+Total Complaints = 
+COUNTROWS(FactComplaint)
+
+Open Complaints = 
+CALCULATE(
+    COUNTROWS(FactComplaint),
+    FactComplaint[complaint_status] IN {"Open", "In Progress"}
+)
+
+Resolved Complaints = 
+CALCULATE(
+    COUNTROWS(FactComplaint),
+    FactComplaint[complaint_status] IN {"Resolved", "Closed"}
+)
+
+Complaint Resolution Rate % = 
+DIVIDE([Resolved Complaints], [Total Complaints], 0)
+
+Average Resolution Time (Hrs) = 
+AVERAGE(FactComplaint[resolution_hours])
+
+Average CSAT Score = 
+AVERAGE(FactComplaint[satisfaction_score])
+
+// === PAGE 4: NETWORK PERFORMANCE ===
+
+Total Network Incidents = 
+COUNTROWS(FactNetworkIncident)
+
+Total Downtime Hours = 
+SUM(FactNetworkIncident[downtime_hours])
+
+Average MTTR (Hrs) = 
+AVERAGE(FactNetworkIncident[downtime_hours])
+
+Total Impacted Subscribers = 
+SUM(FactNetworkIncident[affected_customers_est])
+
+Critical Incidents = 
+CALCULATE(
+    COUNTROWS(FactNetworkIncident),
+    FactNetworkIncident[incident_severity] = "Critical"
+)

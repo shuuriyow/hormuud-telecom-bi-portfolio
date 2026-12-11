@@ -1,0 +1,261 @@
+incident_id,date_key,region,city,site_code,technology,root_cause,incident_severity,downtime_hours,affected_customers_est,incident_status
+9001,20260215,Bari,Bosaso,HRM-BAR-295,Fiber Backbone,Power Outage / Generator Fault,Major,6.16,7114,Restored
+9002,20250112,Banadir,Mogadishu,HRM-BAN-291,4G LTE,Fiber Cut (Road Construction),Major,0.68,11508,Restored
+9003,20241115,Bay,Baidoa,HRM-BAY-327,4G LTE,Radio Base Station Hardware,Minor,1.4,848,Restored
+9004,20260304,Banadir,Mogadishu,HRM-BAN-152,4G LTE,Power Outage / Generator Fault,Major,4.1,10996,Restored
+9005,20261016,Banadir,Mogadishu,HRM-BAN-141,2G Voice,Power Outage / Generator Fault,Minor,2.01,363,Restored
+9006,20240524,Banadir,Mogadishu,HRM-BAN-418,4G LTE,Power Outage / Generator Fault,Major,5.21,2824,Restored
+9007,20240809,Lower Juba,Kismayo,HRM-LOW-411,4G LTE,Core Transmission Congestion,Critical,6.49,15219,Restored
+9008,20260323,Woqooyi Galbeed,Hargeisa,HRM-WOQ-281,4G LTE,Radio Base Station Hardware,Minor,1.08,1342,Restored
+9009,20260502,Hiiraan,Beledweyne,HRM-HII-376,Fiber Backbone,Power Outage / Generator Fault,Major,9.12,7391,Restored
+9010,20240626,Lower Juba,Kismayo,HRM-LOW-335,3G,Power Outage / Generator Fault,Major,8.11,10969,Restored
+9011,20261030,Banadir,Mogadishu,HRM-BAN-442,2G Voice,Radio Base Station Hardware,Major,6.11,2555,Restored
+9012,20250426,Banadir,Mogadishu,HRM-BAN-404,4G LTE,Radio Base Station Hardware,Minor,4.83,1422,Restored
+9013,20240707,Banadir,Mogadishu,HRM-BAN-125,4G LTE,Core Transmission Congestion,Critical,11.17,32871,Restored
+9014,20240707,Mudug,Galkayo,HRM-MUD-142,Fiber Backbone,Fiber Cut (Road Construction),Critical,21.6,26059,Restored
+9015,20260620,Bari,Bosaso,HRM-BAR-205,5G,Weather / Environmental,Major,6.2,10735,Restored
+9016,20250715,Lower Juba,Kismayo,HRM-LOW-201,4G LTE,Fiber Cut (Road Construction),Major,2.91,2952,Restored
+9017,20240807,Banadir,Mogadishu,HRM-BAN-424,4G LTE,Power Outage / Generator Fault,Critical,5.1,21298,Monitoring
+9018,20240219,Banadir,Mogadishu,HRM-BAN-279,5G,Fiber Cut (Road Construction),Critical,6.76,34584,Restored
+9019,20250920,Banadir,Mogadishu,HRM-BAN-427,4G LTE,Power Outage / Generator Fault,Minor,2.15,789,Active Outage
+9020,20250208,Banadir,Mogadishu,HRM-BAN-129,4G LTE,Power Outage / Generator Fault,Major,17.09,5262,Monitoring
+9021,20250207,Banadir,Mogadishu,HRM-BAN-306,Fiber Backbone,Fiber Cut (Road Construction),Minor,0.97,324,Restored
+9022,20240924,Banadir,Mogadishu,HRM-BAN-341,Fiber Backbone,Power Outage / Generator Fault,Minor,2.62,1474,Restored
+9023,20260416,Lower Juba,Kismayo,HRM-LOW-358,Fiber Backbone,Fiber Cut (Road Construction),Critical,31.73,24199,Restored
+9024,20240225,Lower Juba,Kismayo,HRM-LOW-457,5G,Radio Base Station Hardware,Minor,1.62,1821,Restored
+9025,20261029,Lower Juba,Kismayo,HRM-LOW-304,3G,Radio Base Station Hardware,Minor,2.29,2000,Restored
+9026,20260412,Banadir,Mogadishu,HRM-BAN-242,5G,Core Transmission Congestion,Major,2.32,4637,Restored
+9027,20250101,Banadir,Mogadishu,HRM-BAN-451,2G Voice,Radio Base Station Hardware,Minor,1.2,810,Restored
+9028,20241108,Mudug,Galkayo,HRM-MUD-441,4G LTE,Core Transmission Congestion,Minor,0.57,1924,Restored
+9029,20260503,Bay,Baidoa,HRM-BAY-499,4G LTE,Fiber Cut (Road Construction),Major,0.78,6620,Restored
+9030,20261010,Banadir,Mogadishu,HRM-BAN-493,4G LTE,Power Outage / Generator Fault,Critical,7.34,28418,Restored
+9031,20260905,Woqooyi Galbeed,Hargeisa,HRM-WOQ-196,2G Voice,Power Outage / Generator Fault,Minor,1.3,1422,Restored
+9032,20240117,Woqooyi Galbeed,Hargeisa,HRM-WOQ-199,5G,Radio Base Station Hardware,Minor,3.36,597,Restored
+9033,20240219,Lower Juba,Kismayo,HRM-LOW-280,2G Voice,Power Outage / Generator Fault,Major,11.13,9552,Restored
+9034,20240905,Bari,Bosaso,HRM-BAR-416,Fiber Backbone,Power Outage / Generator Fault,Minor,3.14,2083,Restored
+9035,20240317,Bay,Baidoa,HRM-BAY-137,Fiber Backbone,Power Outage / Generator Fault,Minor,1.71,1347,Restored
+9036,20240616,Hiiraan,Beledweyne,HRM-HII-204,4G LTE,Fiber Cut (Road Construction),Minor,2.68,2341,Monitoring
+9037,20260306,Banadir,Mogadishu,HRM-BAN-467,4G LTE,Weather / Environmental,Major,11.76,3240,Restored
+9038,20250521,Lower Juba,Kismayo,HRM-LOW-286,4G LTE,Fiber Cut (Road Construction),Minor,1.61,373,Restored
+9039,20260528,Mudug,Galkayo,HRM-MUD-308,4G LTE,Power Outage / Generator Fault,Critical,0.91,41054,Restored
+9040,20240310,Banadir,Mogadishu,HRM-BAN-327,3G,Fiber Cut (Road Construction),Minor,0.84,394,Restored
+9041,20240214,Bari,Bosaso,HRM-BAR-383,3G,Radio Base Station Hardware,Minor,2.45,1942,Restored
+9042,20260118,Gedo,Bardhere,HRM-GED-343,4G LTE,Power Outage / Generator Fault,Minor,2.34,1985,Restored
+9043,20241224,Bay,Baidoa,HRM-BAY-349,4G LTE,Power Outage / Generator Fault,Major,3.58,10564,Restored
+9044,20250907,Banadir,Mogadishu,HRM-BAN-137,4G LTE,Fiber Cut (Road Construction),Minor,4.41,1443,Restored
+9045,20250205,Banadir,Mogadishu,HRM-BAN-256,4G LTE,Fiber Cut (Road Construction),Minor,1.73,2108,Restored
+9046,20250208,Bay,Baidoa,HRM-BAY-166,4G LTE,Fiber Cut (Road Construction),Critical,1.15,38532,Restored
+9047,20260106,Woqooyi Galbeed,Hargeisa,HRM-WOQ-339,4G LTE,Power Outage / Generator Fault,Minor,1.44,785,Restored
+9048,20240407,Banadir,Mogadishu,HRM-BAN-408,3G,Radio Base Station Hardware,Minor,3.24,1859,Restored
+9049,20240103,Banadir,Mogadishu,HRM-BAN-350,4G LTE,Fiber Cut (Road Construction),Minor,0.66,1416,Restored
+9050,20250228,Banadir,Mogadishu,HRM-BAN-214,5G,Weather / Environmental,Minor,2.3,1603,Restored
+9051,20261024,Bari,Bosaso,HRM-BAR-125,2G Voice,Weather / Environmental,Minor,0.44,1932,Restored
+9052,20241214,Banadir,Mogadishu,HRM-BAN-345,3G,Radio Base Station Hardware,Major,1.39,11906,Active Outage
+9053,20240705,Lower Juba,Kismayo,HRM-LOW-134,Fiber Backbone,Fiber Cut (Road Construction),Major,2.86,3746,Restored
+9054,20260106,Banadir,Mogadishu,HRM-BAN-264,3G,Fiber Cut (Road Construction),Minor,1.05,1943,Monitoring
+9055,20260515,Lower Juba,Kismayo,HRM-LOW-344,Fiber Backbone,Fiber Cut (Road Construction),Major,8.48,9915,Restored
+9056,20241213,Banadir,Mogadishu,HRM-BAN-239,2G Voice,Weather / Environmental,Critical,6.56,41000,Restored
+9057,20251117,Banadir,Mogadishu,HRM-BAN-165,3G,Radio Base Station Hardware,Critical,12.34,16994,Restored
+9058,20240727,Hiiraan,Beledweyne,HRM-HII-316,2G Voice,Weather / Environmental,Minor,4.96,2128,Restored
+9059,20240503,Gedo,Bardhere,HRM-GED-407,4G LTE,Fiber Cut (Road Construction),Major,6.77,5854,Restored
+9060,20240831,Banadir,Mogadishu,HRM-BAN-448,4G LTE,Core Transmission Congestion,Major,3.23,8089,Restored
+9061,20250415,Woqooyi Galbeed,Hargeisa,HRM-WOQ-300,4G LTE,Weather / Environmental,Critical,17.82,17711,Restored
+9062,20241209,Banadir,Mogadishu,HRM-BAN-409,4G LTE,Weather / Environmental,Minor,3.46,858,Restored
+9063,20240713,Gedo,Bardhere,HRM-GED-202,Fiber Backbone,Radio Base Station Hardware,Critical,26.36,22232,Restored
+9064,20251227,Bari,Bosaso,HRM-BAR-234,2G Voice,Fiber Cut (Road Construction),Major,3.15,10958,Restored
+9065,20251024,Banadir,Mogadishu,HRM-BAN-254,5G,Fiber Cut (Road Construction),Minor,0.3,1408,Restored
+9066,20260827,Banadir,Mogadishu,HRM-BAN-279,4G LTE,Radio Base Station Hardware,Major,11.19,4265,Active Outage
+9067,20250207,Bay,Baidoa,HRM-BAY-437,2G Voice,Power Outage / Generator Fault,Minor,1.05,1643,Restored
+9068,20240921,Mudug,Galkayo,HRM-MUD-204,2G Voice,Power Outage / Generator Fault,Major,14.88,2986,Restored
+9069,20260826,Woqooyi Galbeed,Hargeisa,HRM-WOQ-299,3G,Power Outage / Generator Fault,Major,18.41,5684,Restored
+9070,20240329,Bay,Baidoa,HRM-BAY-475,Fiber Backbone,Fiber Cut (Road Construction),Major,2.78,5405,Restored
+9071,20260823,Banadir,Mogadishu,HRM-BAN-144,3G,Core Transmission Congestion,Major,7.33,4623,Restored
+9072,20240420,Bay,Baidoa,HRM-BAY-115,4G LTE,Fiber Cut (Road Construction),Minor,2.43,701,Restored
+9073,20260716,Hiiraan,Beledweyne,HRM-HII-262,Fiber Backbone,Power Outage / Generator Fault,Minor,1.73,2034,Restored
+9074,20240714,Banadir,Mogadishu,HRM-BAN-142,4G LTE,Power Outage / Generator Fault,Minor,0.83,2396,Restored
+9075,20250728,Hiiraan,Beledweyne,HRM-HII-200,Fiber Backbone,Power Outage / Generator Fault,Minor,4.67,517,Restored
+9076,20251106,Banadir,Mogadishu,HRM-BAN-380,4G LTE,Radio Base Station Hardware,Minor,2.27,812,Monitoring
+9077,20241003,Mudug,Galkayo,HRM-MUD-143,4G LTE,Core Transmission Congestion,Critical,7.92,40001,Restored
+9078,20241229,Banadir,Mogadishu,HRM-BAN-115,3G,Power Outage / Generator Fault,Major,9.38,11496,Restored
+9079,20250303,Hiiraan,Beledweyne,HRM-HII-153,4G LTE,Radio Base Station Hardware,Minor,2.52,1044,Restored
+9080,20250314,Mudug,Galkayo,HRM-MUD-272,3G,Radio Base Station Hardware,Minor,1.47,718,Restored
+9081,20260820,Woqooyi Galbeed,Hargeisa,HRM-WOQ-469,4G LTE,Radio Base Station Hardware,Minor,6.1,1379,Restored
+9082,20240325,Banadir,Mogadishu,HRM-BAN-277,Fiber Backbone,Radio Base Station Hardware,Minor,6.77,1564,Restored
+9083,20250301,Banadir,Mogadishu,HRM-BAN-158,Fiber Backbone,Power Outage / Generator Fault,Minor,1.96,661,Restored
+9084,20240225,Banadir,Mogadishu,HRM-BAN-297,4G LTE,Power Outage / Generator Fault,Major,4.84,5152,Restored
+9085,20260115,Bari,Bosaso,HRM-BAR-221,Fiber Backbone,Radio Base Station Hardware,Major,8.5,5514,Restored
+9086,20240503,Banadir,Mogadishu,HRM-BAN-260,4G LTE,Power Outage / Generator Fault,Minor,2.56,1327,Restored
+9087,20240105,Gedo,Bardhere,HRM-GED-139,Fiber Backbone,Radio Base Station Hardware,Major,7.48,8760,Restored
+9088,20260925,Hiiraan,Beledweyne,HRM-HII-423,3G,Fiber Cut (Road Construction),Major,4.06,3807,Restored
+9089,20240731,Banadir,Mogadishu,HRM-BAN-272,4G LTE,Power Outage / Generator Fault,Major,2.91,10436,Restored
+9090,20240124,Banadir,Mogadishu,HRM-BAN-277,4G LTE,Weather / Environmental,Major,23.87,5016,Restored
+9091,20240829,Banadir,Mogadishu,HRM-BAN-270,3G,Power Outage / Generator Fault,Major,13.78,4452,Restored
+9092,20251226,Banadir,Mogadishu,HRM-BAN-162,Fiber Backbone,Power Outage / Generator Fault,Minor,1.92,2301,Restored
+9093,20251109,Bari,Bosaso,HRM-BAR-166,2G Voice,Power Outage / Generator Fault,Critical,11.92,35840,Restored
+9094,20251018,Hiiraan,Beledweyne,HRM-HII-203,4G LTE,Power Outage / Generator Fault,Minor,1.38,1618,Restored
+9095,20240722,Banadir,Mogadishu,HRM-BAN-496,Fiber Backbone,Fiber Cut (Road Construction),Minor,1.78,2111,Restored
+9096,20251030,Woqooyi Galbeed,Hargeisa,HRM-WOQ-248,Fiber Backbone,Radio Base Station Hardware,Minor,0.87,1373,Restored
+9097,20260825,Bari,Bosaso,HRM-BAR-185,4G LTE,Fiber Cut (Road Construction),Minor,3.11,2110,Restored
+9098,20240429,Mudug,Galkayo,HRM-MUD-194,4G LTE,Fiber Cut (Road Construction),Major,5.32,7147,Restored
+9099,20250315,Bay,Baidoa,HRM-BAY-395,4G LTE,Power Outage / Generator Fault,Major,3.43,4288,Restored
+9100,20260817,Hiiraan,Beledweyne,HRM-HII-458,3G,Radio Base Station Hardware,Minor,3.11,325,Restored
+9101,20241123,Woqooyi Galbeed,Hargeisa,HRM-WOQ-316,4G LTE,Core Transmission Congestion,Minor,2.26,2090,Restored
+9102,20240907,Hiiraan,Beledweyne,HRM-HII-241,4G LTE,Radio Base Station Hardware,Minor,1.81,1296,Restored
+9103,20250712,Banadir,Mogadishu,HRM-BAN-184,4G LTE,Power Outage / Generator Fault,Major,7.35,11750,Restored
+9104,20240117,Hiiraan,Beledweyne,HRM-HII-377,Fiber Backbone,Fiber Cut (Road Construction),Major,4.29,6723,Restored
+9105,20241012,Gedo,Bardhere,HRM-GED-407,3G,Fiber Cut (Road Construction),Minor,2.03,1185,Restored
+9106,20260102,Woqooyi Galbeed,Hargeisa,HRM-WOQ-186,3G,Fiber Cut (Road Construction),Major,6.81,2624,Restored
+9107,20250806,Woqooyi Galbeed,Hargeisa,HRM-WOQ-161,Fiber Backbone,Power Outage / Generator Fault,Minor,2.56,1857,Restored
+9108,20260511,Mudug,Galkayo,HRM-MUD-316,3G,Fiber Cut (Road Construction),Minor,2.5,1938,Restored
+9109,20240128,Hiiraan,Beledweyne,HRM-HII-271,5G,Fiber Cut (Road Construction),Minor,1.57,322,Restored
+9110,20260309,Woqooyi Galbeed,Hargeisa,HRM-WOQ-135,2G Voice,Core Transmission Congestion,Minor,0.98,2149,Restored
+9111,20250730,Banadir,Mogadishu,HRM-BAN-320,3G,Radio Base Station Hardware,Minor,1.05,2495,Restored
+9112,20240826,Banadir,Mogadishu,HRM-BAN-112,4G LTE,Fiber Cut (Road Construction),Major,2.58,10449,Restored
+9113,20250507,Banadir,Mogadishu,HRM-BAN-276,5G,Core Transmission Congestion,Major,1.68,7627,Monitoring
+9114,20250324,Banadir,Mogadishu,HRM-BAN-103,4G LTE,Power Outage / Generator Fault,Minor,0.46,1004,Restored
+9115,20260705,Banadir,Mogadishu,HRM-BAN-331,5G,Weather / Environmental,Critical,6.92,30713,Restored
+9116,20251115,Bay,Baidoa,HRM-BAY-234,4G LTE,Fiber Cut (Road Construction),Critical,17.7,37203,Restored
+9117,20251116,Banadir,Mogadishu,HRM-BAN-146,5G,Power Outage / Generator Fault,Major,11.44,11735,Restored
+9118,20241124,Lower Juba,Kismayo,HRM-LOW-468,4G LTE,Fiber Cut (Road Construction),Major,4.08,4045,Restored
+9119,20240509,Banadir,Mogadishu,HRM-BAN-286,4G LTE,Fiber Cut (Road Construction),Minor,0.45,840,Restored
+9120,20260109,Banadir,Mogadishu,HRM-BAN-103,5G,Radio Base Station Hardware,Major,4.57,7299,Restored
+9121,20260201,Banadir,Mogadishu,HRM-BAN-337,4G LTE,Core Transmission Congestion,Major,2.39,10970,Restored
+9122,20240425,Hiiraan,Beledweyne,HRM-HII-191,Fiber Backbone,Core Transmission Congestion,Minor,0.64,2027,Restored
+9123,20241214,Bay,Baidoa,HRM-BAY-216,Fiber Backbone,Power Outage / Generator Fault,Minor,0.86,870,Restored
+9124,20260620,Hiiraan,Beledweyne,HRM-HII-368,4G LTE,Power Outage / Generator Fault,Minor,0.3,835,Restored
+9125,20260714,Banadir,Mogadishu,HRM-BAN-436,4G LTE,Core Transmission Congestion,Critical,9.07,28978,Restored
+9126,20240816,Woqooyi Galbeed,Hargeisa,HRM-WOQ-435,3G,Fiber Cut (Road Construction),Minor,2.06,624,Restored
+9127,20250119,Hiiraan,Beledweyne,HRM-HII-403,4G LTE,Power Outage / Generator Fault,Minor,2.58,1375,Restored
+9128,20260310,Bay,Baidoa,HRM-BAY-274,4G LTE,Power Outage / Generator Fault,Major,9.93,10705,Restored
+9129,20260908,Banadir,Mogadishu,HRM-BAN-250,4G LTE,Core Transmission Congestion,Critical,1.95,44963,Monitoring
+9130,20240515,Bari,Bosaso,HRM-BAR-185,4G LTE,Weather / Environmental,Minor,1.82,1135,Restored
+9131,20261101,Banadir,Mogadishu,HRM-BAN-379,4G LTE,Core Transmission Congestion,Minor,1.12,1579,Restored
+9132,20250710,Mudug,Galkayo,HRM-MUD-327,3G,Fiber Cut (Road Construction),Minor,0.53,2158,Restored
+9133,20251014,Banadir,Mogadishu,HRM-BAN-268,2G Voice,Weather / Environmental,Minor,6.02,937,Restored
+9134,20240528,Banadir,Mogadishu,HRM-BAN-484,4G LTE,Core Transmission Congestion,Major,8.47,9591,Restored
+9135,20250309,Hiiraan,Beledweyne,HRM-HII-358,4G LTE,Fiber Cut (Road Construction),Minor,0.41,1860,Restored
+9136,20250710,Banadir,Mogadishu,HRM-BAN-172,5G,Core Transmission Congestion,Major,6.23,9328,Restored
+9137,20240709,Woqooyi Galbeed,Hargeisa,HRM-WOQ-392,Fiber Backbone,Power Outage / Generator Fault,Major,7.47,6730,Restored
+9138,20250330,Woqooyi Galbeed,Hargeisa,HRM-WOQ-478,4G LTE,Fiber Cut (Road Construction),Major,12.55,11051,Restored
+9139,20240305,Banadir,Mogadishu,HRM-BAN-227,Fiber Backbone,Fiber Cut (Road Construction),Major,2.18,3036,Restored
+9140,20260611,Lower Juba,Kismayo,HRM-LOW-478,4G LTE,Radio Base Station Hardware,Minor,5.55,1751,Restored
+9141,20250317,Woqooyi Galbeed,Hargeisa,HRM-WOQ-110,Fiber Backbone,Fiber Cut (Road Construction),Major,7.21,11443,Restored
+9142,20250318,Banadir,Mogadishu,HRM-BAN-451,2G Voice,Power Outage / Generator Fault,Minor,1.64,2352,Restored
+9143,20260407,Bari,Bosaso,HRM-BAR-455,4G LTE,Core Transmission Congestion,Major,2.44,10025,Restored
+9144,20261027,Banadir,Mogadishu,HRM-BAN-248,4G LTE,Power Outage / Generator Fault,Major,6.97,6910,Restored
+9145,20250213,Bari,Bosaso,HRM-BAR-455,Fiber Backbone,Fiber Cut (Road Construction),Major,20.94,9200,Restored
+9146,20250206,Bay,Baidoa,HRM-BAY-177,Fiber Backbone,Fiber Cut (Road Construction),Minor,5.41,2416,Restored
+9147,20260221,Lower Juba,Kismayo,HRM-LOW-493,Fiber Backbone,Fiber Cut (Road Construction),Minor,5.4,1021,Restored
+9148,20250422,Woqooyi Galbeed,Hargeisa,HRM-WOQ-430,2G Voice,Fiber Cut (Road Construction),Minor,1.42,336,Restored
+9149,20240117,Banadir,Mogadishu,HRM-BAN-117,4G LTE,Weather / Environmental,Major,9.13,6335,Restored
+9150,20250606,Banadir,Mogadishu,HRM-BAN-355,4G LTE,Radio Base Station Hardware,Minor,3.2,1297,Restored
+9151,20250627,Banadir,Mogadishu,HRM-BAN-461,Fiber Backbone,Radio Base Station Hardware,Major,4.41,7616,Restored
+9152,20260208,Woqooyi Galbeed,Hargeisa,HRM-WOQ-141,Fiber Backbone,Radio Base Station Hardware,Minor,0.3,1320,Restored
+9153,20240515,Gedo,Bardhere,HRM-GED-107,4G LTE,Core Transmission Congestion,Major,6.93,9727,Restored
+9154,20260129,Hiiraan,Beledweyne,HRM-HII-227,4G LTE,Power Outage / Generator Fault,Critical,11.59,29235,Monitoring
+9155,20260201,Banadir,Mogadishu,HRM-BAN-163,Fiber Backbone,Power Outage / Generator Fault,Minor,2.75,2202,Restored
+9156,20260212,Bay,Baidoa,HRM-BAY-239,Fiber Backbone,Core Transmission Congestion,Major,6.33,7392,Restored
+9157,20250317,Woqooyi Galbeed,Hargeisa,HRM-WOQ-179,4G LTE,Power Outage / Generator Fault,Minor,2.15,1891,Restored
+9158,20261016,Banadir,Mogadishu,HRM-BAN-164,4G LTE,Power Outage / Generator Fault,Major,7.94,6420,Monitoring
+9159,20240428,Banadir,Mogadishu,HRM-BAN-117,4G LTE,Core Transmission Congestion,Minor,1.78,326,Restored
+9160,20241208,Bari,Bosaso,HRM-BAR-297,4G LTE,Radio Base Station Hardware,Minor,0.94,1346,Active Outage
+9161,20260730,Hiiraan,Beledweyne,HRM-HII-278,3G,Power Outage / Generator Fault,Major,1.46,5293,Restored
+9162,20261019,Bay,Baidoa,HRM-BAY-214,4G LTE,Weather / Environmental,Critical,9.6,43112,Restored
+9163,20240323,Banadir,Mogadishu,HRM-BAN-497,4G LTE,Power Outage / Generator Fault,Minor,1.48,2089,Restored
+9164,20241122,Banadir,Mogadishu,HRM-BAN-420,4G LTE,Weather / Environmental,Minor,3.56,473,Active Outage
+9165,20251027,Banadir,Mogadishu,HRM-BAN-117,4G LTE,Power Outage / Generator Fault,Minor,4.81,340,Restored
+9166,20250526,Banadir,Mogadishu,HRM-BAN-219,4G LTE,Fiber Cut (Road Construction),Minor,1.31,2242,Restored
+9167,20261021,Bari,Bosaso,HRM-BAR-406,2G Voice,Weather / Environmental,Minor,0.3,2028,Monitoring
+9168,20240712,Woqooyi Galbeed,Hargeisa,HRM-WOQ-140,5G,Fiber Cut (Road Construction),Major,3.75,7541,Restored
+9169,20251216,Banadir,Mogadishu,HRM-BAN-267,4G LTE,Fiber Cut (Road Construction),Minor,3.22,671,Restored
+9170,20241122,Hiiraan,Beledweyne,HRM-HII-408,3G,Radio Base Station Hardware,Major,8.5,11573,Restored
+9171,20260725,Woqooyi Galbeed,Hargeisa,HRM-WOQ-269,3G,Power Outage / Generator Fault,Critical,24.79,30815,Restored
+9172,20260521,Lower Juba,Kismayo,HRM-LOW-417,5G,Power Outage / Generator Fault,Major,4.09,3651,Restored
+9173,20240802,Bari,Bosaso,HRM-BAR-308,4G LTE,Radio Base Station Hardware,Major,4.44,8434,Restored
+9174,20261122,Banadir,Mogadishu,HRM-BAN-128,3G,Power Outage / Generator Fault,Minor,2.25,1948,Restored
+9175,20250721,Banadir,Mogadishu,HRM-BAN-428,4G LTE,Radio Base Station Hardware,Major,2.97,4317,Restored
+9176,20260901,Gedo,Bardhere,HRM-GED-223,4G LTE,Radio Base Station Hardware,Minor,4.47,1420,Restored
+9177,20250822,Bay,Baidoa,HRM-BAY-491,Fiber Backbone,Fiber Cut (Road Construction),Major,14.85,10612,Restored
+9178,20260212,Banadir,Mogadishu,HRM-BAN-376,3G,Weather / Environmental,Minor,1.13,1851,Restored
+9179,20240613,Gedo,Bardhere,HRM-GED-245,2G Voice,Core Transmission Congestion,Major,2.79,8566,Restored
+9180,20241224,Mudug,Galkayo,HRM-MUD-248,5G,Core Transmission Congestion,Major,8.69,6990,Restored
+9181,20260615,Banadir,Mogadishu,HRM-BAN-280,4G LTE,Fiber Cut (Road Construction),Minor,8.38,522,Restored
+9182,20251112,Bay,Baidoa,HRM-BAY-351,5G,Power Outage / Generator Fault,Critical,7.95,36798,Restored
+9183,20240115,Banadir,Mogadishu,HRM-BAN-439,4G LTE,Power Outage / Generator Fault,Major,6.92,7087,Restored
+9184,20251123,Banadir,Mogadishu,HRM-BAN-120,2G Voice,Radio Base Station Hardware,Major,5.72,9465,Restored
+9185,20240226,Banadir,Mogadishu,HRM-BAN-463,Fiber Backbone,Radio Base Station Hardware,Minor,3.28,494,Restored
+9186,20250216,Bay,Baidoa,HRM-BAY-261,Fiber Backbone,Fiber Cut (Road Construction),Minor,0.53,468,Restored
+9187,20260513,Banadir,Mogadishu,HRM-BAN-261,4G LTE,Power Outage / Generator Fault,Critical,17.58,43372,Restored
+9188,20240426,Woqooyi Galbeed,Hargeisa,HRM-WOQ-371,3G,Radio Base Station Hardware,Minor,2.3,1656,Restored
+9189,20250125,Mudug,Galkayo,HRM-MUD-439,2G Voice,Radio Base Station Hardware,Critical,14.66,13502,Restored
+9190,20260304,Bay,Baidoa,HRM-BAY-417,5G,Fiber Cut (Road Construction),Minor,1.08,357,Restored
+9191,20240822,Banadir,Mogadishu,HRM-BAN-479,5G,Fiber Cut (Road Construction),Minor,1.73,1076,Restored
+9192,20241216,Bari,Bosaso,HRM-BAR-424,2G Voice,Radio Base Station Hardware,Minor,2.68,2104,Restored
+9193,20250125,Banadir,Mogadishu,HRM-BAN-225,5G,Power Outage / Generator Fault,Major,3.94,7708,Monitoring
+9194,20240325,Banadir,Mogadishu,HRM-BAN-484,5G,Power Outage / Generator Fault,Critical,10.69,38848,Restored
+9195,20240606,Mudug,Galkayo,HRM-MUD-281,4G LTE,Power Outage / Generator Fault,Major,6.52,3888,Restored
+9196,20260925,Banadir,Mogadishu,HRM-BAN-139,4G LTE,Fiber Cut (Road Construction),Minor,2.88,1000,Restored
+9197,20260515,Banadir,Mogadishu,HRM-BAN-322,4G LTE,Weather / Environmental,Critical,5.04,25254,Restored
+9198,20260107,Banadir,Mogadishu,HRM-BAN-337,Fiber Backbone,Power Outage / Generator Fault,Major,11.88,3013,Restored
+9199,20240305,Mudug,Galkayo,HRM-MUD-276,5G,Fiber Cut (Road Construction),Critical,10.69,42466,Restored
+9200,20240910,Banadir,Mogadishu,HRM-BAN-110,2G Voice,Fiber Cut (Road Construction),Major,2.75,6746,Restored
+9201,20241227,Bari,Bosaso,HRM-BAR-125,Fiber Backbone,Core Transmission Congestion,Major,2.97,4868,Restored
+9202,20240408,Banadir,Mogadishu,HRM-BAN-247,4G LTE,Power Outage / Generator Fault,Minor,0.56,1687,Restored
+9203,20260729,Banadir,Mogadishu,HRM-BAN-282,4G LTE,Power Outage / Generator Fault,Major,13.96,7430,Restored
+9204,20260724,Banadir,Mogadishu,HRM-BAN-310,2G Voice,Radio Base Station Hardware,Minor,2.96,912,Restored
+9205,20241125,Banadir,Mogadishu,HRM-BAN-143,3G,Radio Base Station Hardware,Major,4.19,8606,Monitoring
+9206,20240704,Banadir,Mogadishu,HRM-BAN-295,5G,Power Outage / Generator Fault,Major,3.48,8535,Restored
+9207,20241115,Banadir,Mogadishu,HRM-BAN-293,Fiber Backbone,Fiber Cut (Road Construction),Major,2.41,3665,Monitoring
+9208,20240622,Bay,Baidoa,HRM-BAY-243,4G LTE,Power Outage / Generator Fault,Minor,1.75,1500,Restored
+9209,20241022,Banadir,Mogadishu,HRM-BAN-385,Fiber Backbone,Power Outage / Generator Fault,Major,5.3,4361,Restored
+9210,20240918,Banadir,Mogadishu,HRM-BAN-336,3G,Core Transmission Congestion,Major,4.16,3316,Restored
+9211,20260818,Lower Juba,Kismayo,HRM-LOW-209,4G LTE,Fiber Cut (Road Construction),Major,0.38,4414,Active Outage
+9212,20260608,Lower Juba,Kismayo,HRM-LOW-450,4G LTE,Power Outage / Generator Fault,Major,5.51,9572,Restored
+9213,20250714,Woqooyi Galbeed,Hargeisa,HRM-WOQ-238,Fiber Backbone,Weather / Environmental,Major,9.34,10030,Restored
+9214,20241105,Hiiraan,Beledweyne,HRM-HII-480,Fiber Backbone,Power Outage / Generator Fault,Critical,37.59,33516,Monitoring
+9215,20251203,Banadir,Mogadishu,HRM-BAN-212,Fiber Backbone,Fiber Cut (Road Construction),Minor,3.11,2483,Restored
+9216,20240609,Banadir,Mogadishu,HRM-BAN-170,Fiber Backbone,Radio Base Station Hardware,Major,3.08,5310,Restored
+9217,20241224,Banadir,Mogadishu,HRM-BAN-444,4G LTE,Power Outage / Generator Fault,Major,14.29,6478,Active Outage
+9218,20250924,Banadir,Mogadishu,HRM-BAN-252,3G,Power Outage / Generator Fault,Critical,7.97,37736,Restored
+9219,20241028,Banadir,Mogadishu,HRM-BAN-409,Fiber Backbone,Fiber Cut (Road Construction),Minor,5.44,388,Restored
+9220,20260523,Banadir,Mogadishu,HRM-BAN-193,4G LTE,Power Outage / Generator Fault,Major,3.88,2821,Restored
+9221,20260624,Bay,Baidoa,HRM-BAY-467,4G LTE,Fiber Cut (Road Construction),Minor,0.66,1312,Restored
+9222,20250517,Bari,Bosaso,HRM-BAR-227,3G,Fiber Cut (Road Construction),Minor,2.58,1317,Restored
+9223,20240210,Bari,Bosaso,HRM-BAR-378,3G,Power Outage / Generator Fault,Minor,2.82,1696,Restored
+9224,20250602,Hiiraan,Beledweyne,HRM-HII-366,Fiber Backbone,Power Outage / Generator Fault,Major,3.85,10455,Active Outage
+9225,20240815,Woqooyi Galbeed,Hargeisa,HRM-WOQ-437,Fiber Backbone,Power Outage / Generator Fault,Minor,1.8,1286,Restored
+9226,20250317,Bari,Bosaso,HRM-BAR-477,Fiber Backbone,Fiber Cut (Road Construction),Major,5.81,11733,Restored
+9227,20240828,Woqooyi Galbeed,Hargeisa,HRM-WOQ-407,3G,Fiber Cut (Road Construction),Critical,16.51,15416,Restored
+9228,20241228,Banadir,Mogadishu,HRM-BAN-185,4G LTE,Fiber Cut (Road Construction),Major,6.0,11967,Restored
+9229,20241004,Woqooyi Galbeed,Hargeisa,HRM-WOQ-284,5G,Fiber Cut (Road Construction),Minor,1.77,1009,Restored
+9230,20250728,Hiiraan,Beledweyne,HRM-HII-108,Fiber Backbone,Fiber Cut (Road Construction),Critical,34.07,12629,Monitoring
+9231,20260320,Mudug,Galkayo,HRM-MUD-481,4G LTE,Fiber Cut (Road Construction),Major,5.78,10405,Restored
+9232,20240714,Banadir,Mogadishu,HRM-BAN-110,5G,Core Transmission Congestion,Minor,2.13,877,Restored
+9233,20260818,Banadir,Mogadishu,HRM-BAN-458,3G,Power Outage / Generator Fault,Major,8.7,3917,Restored
+9234,20250811,Woqooyi Galbeed,Hargeisa,HRM-WOQ-106,4G LTE,Fiber Cut (Road Construction),Critical,10.29,37791,Restored
+9235,20260406,Banadir,Mogadishu,HRM-BAN-106,4G LTE,Fiber Cut (Road Construction),Critical,8.82,19879,Restored
+9236,20260528,Woqooyi Galbeed,Hargeisa,HRM-WOQ-255,4G LTE,Power Outage / Generator Fault,Major,3.17,9252,Restored
+9237,20260901,Hiiraan,Beledweyne,HRM-HII-310,Fiber Backbone,Power Outage / Generator Fault,Minor,0.38,1848,Restored
+9238,20240706,Woqooyi Galbeed,Hargeisa,HRM-WOQ-210,Fiber Backbone,Weather / Environmental,Major,0.99,9414,Restored
+9239,20260509,Banadir,Mogadishu,HRM-BAN-310,2G Voice,Fiber Cut (Road Construction),Major,6.1,10283,Restored
+9240,20240131,Bari,Bosaso,HRM-BAR-453,3G,Weather / Environmental,Major,4.18,10890,Restored
+9241,20250224,Bari,Bosaso,HRM-BAR-340,4G LTE,Fiber Cut (Road Construction),Critical,21.37,13284,Restored
+9242,20251109,Woqooyi Galbeed,Hargeisa,HRM-WOQ-141,3G,Power Outage / Generator Fault,Minor,1.06,1493,Restored
+9243,20260524,Woqooyi Galbeed,Hargeisa,HRM-WOQ-452,4G LTE,Radio Base Station Hardware,Major,1.86,7320,Restored
+9244,20260429,Bay,Baidoa,HRM-BAY-240,5G,Power Outage / Generator Fault,Critical,8.95,37725,Restored
+9245,20260410,Banadir,Mogadishu,HRM-BAN-274,4G LTE,Weather / Environmental,Minor,1.59,1770,Restored
+9246,20240623,Banadir,Mogadishu,HRM-BAN-434,4G LTE,Power Outage / Generator Fault,Critical,9.8,21787,Restored
+9247,20251121,Banadir,Mogadishu,HRM-BAN-354,5G,Power Outage / Generator Fault,Minor,2.6,1336,Restored
+9248,20250817,Gedo,Bardhere,HRM-GED-361,Fiber Backbone,Core Transmission Congestion,Minor,2.97,817,Restored
+9249,20260326,Hiiraan,Beledweyne,HRM-HII-423,4G LTE,Weather / Environmental,Major,3.83,11590,Restored
+9250,20240921,Banadir,Mogadishu,HRM-BAN-397,4G LTE,Core Transmission Congestion,Critical,9.13,29491,Monitoring
+9251,20241203,Banadir,Mogadishu,HRM-BAN-304,4G LTE,Weather / Environmental,Major,21.66,3793,Active Outage
+9252,20261123,Banadir,Mogadishu,HRM-BAN-217,5G,Power Outage / Generator Fault,Minor,0.34,2480,Restored
+9253,20251122,Bari,Bosaso,HRM-BAR-182,3G,Radio Base Station Hardware,Minor,7.12,2302,Restored
+9254,20240905,Banadir,Mogadishu,HRM-BAN-126,4G LTE,Radio Base Station Hardware,Major,7.98,10697,Restored
+9255,20250920,Woqooyi Galbeed,Hargeisa,HRM-WOQ-319,3G,Fiber Cut (Road Construction),Minor,1.91,482,Restored
+9256,20240712,Bari,Bosaso,HRM-BAR-335,Fiber Backbone,Fiber Cut (Road Construction),Minor,0.54,947,Restored
+9257,20241209,Banadir,Mogadishu,HRM-BAN-346,4G LTE,Fiber Cut (Road Construction),Major,20.4,10168,Restored
+9258,20241115,Gedo,Bardhere,HRM-GED-150,5G,Fiber Cut (Road Construction),Major,16.95,10453,Restored
+9259,20260802,Banadir,Mogadishu,HRM-BAN-285,5G,Radio Base Station Hardware,Minor,1.71,1768,Restored
+9260,20260114,Gedo,Bardhere,HRM-GED-111,5G,Fiber Cut (Road Construction),Critical,8.57,15338,Restored
